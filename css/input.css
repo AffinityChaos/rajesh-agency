@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+    --color-green: #016a32;
+    --color-red: #db2324;
+    --color-yellow: #fff10e;
+    --color-blue: #0a78c1;
+    --color-black: #151212;
+    --color-background: linear-gradient(180deg, #dc3545, #41303e);
+    --breakpoint-xs: 30rem;
+    --breakpoint-sm: 40rem;
+    --breakpoint-md: 48rem;
+    --breakpoint-lg: 64rem;
+    --breakpoint-xl: 80rem;
+    --breakpoint-2xl: 90rem;
+    --breakpoint-3xl: 96rem;
+    --breakpoint-4xl: 106.875rem;
+}
+
+@font-face {
+    font-family: "RajeshAgencyFont";
+    src: url("./fonts/RotisSemiSerifStd.woff2") format("woff2"),
+        url("./fonts/RotisSemiSerifStd.woff") format("woff"),
+        url("./fonts/RotisSemiSerifStd.ttf") format("ttf");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "consoFont";
+    src: url("./fonts/Conso-Thin.woff2") format("woff2"),
+        url("./fonts/Conso-Thin.woff") format("woff");
+    font-style: normal;
+    font-display: swap;
+}
+
+.collection-swiper .swiper-wrapper {
+    transition-timing-function: linear !important;
+}
+
+.partner-swiper .swiper-wrapper {
+    transition-timing-function: linear !important;
+}
+
+.overflow-hidden {
+    overflow: hidden !important;
+}
+
+/* Initial state for non-split elements */
+.anim-desc,
+.anim-btn {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+/* Tag Styling */
+.tag-box {
+    display: inline-flex;
+    padding: 6px 16px;
+    background: #403226;
+    border-radius: 50px;
+    margin-bottom: 20px;
+}
+
+.anim-tag {
+    color: #bb9a65;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.875rem;
+    display: inline-block;
+}
+
+/* Background Zoom */
+.slide-bg {
+    transform: scale(1.2);
+    transition: transform 8s ease-out;
+}
+
+.swiper-slide-active .slide-bg {
+    transform: scale(1);
+}
+
+.testimonial-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.testimonial-pagination .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.5);
+    opacity: 1;
+}
+
+.testimonial-pagination .swiper-pagination-bullet-active {
+    background: #ffffff;
+}
+/* Transition Flex only for Desktop */
+@media (min-width: 768px) {
+    .accordion-card {
+        transition: flex 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+        will-change: flex;
+    }
+}

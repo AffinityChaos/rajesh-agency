@@ -1,0 +1,17 @@
+npx @tailwindcss/cli -i ./css/input.css -o ./css/style.css --watch
+
+
+Contact Details:-
+
+Address1 = Varanasi :- 1st Floor, Virat MS, Manduwadih, Varanasi, Uttar Pradesh 221103
+Address2 = Lucknow :- 6/966, Amar Shaheed Path, near Maleshemau Police Chawki, Gomti Nagar, Lucknow, Uttar Pradesh 226010
+
+email: admin@rajesh.agency
+phone: 98390 29777
+
+
+Facebook: https://www.facebook.com/rajeshagency.interior
+Instagram: https://www.instagram.com/rajeshagency/
+LinkedIn: https://www.linkedin.com/company/rajesh-agency/
+
+
