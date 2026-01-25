@@ -15,6 +15,8 @@
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -60,7 +62,7 @@
                 <div class="log">
                     <a href="index.html"><img src="./assets/logo/logo.jpeg" alt="" class="h-16"></a>
                 </div>
-                <div>
+                <div class="hidden md:flex">
                     <nav class="flex gap-12 relative">
 
                         <a href="#" class="text-lg">Home</a>
@@ -121,6 +123,83 @@
                     </nav>
 
                 </div>
+                <div class="lg:hidden" x-data="{ open: false }">
+                    <button @click="open = !open" class="focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path :class="{'hidden': open, 'inline-flex': !open }" class="inline-flex"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16">
+                            </path>
+                            <path :class="{'hidden': !open, 'inline-flex': open }" class="hidden" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+
+                    <!-- Mobile Dropdown -->
+                    <div x-show="open" x-transition
+                        class="absolute top-24 left-0 w-full bg-white border-t border-gray-200 shadow-md z-20"
+                        style="display: none;">
+                        <div class="flex flex-col p-4 space-y-4">
+
+                            <a href="index.html" class="text-base  uppercase">Home</a>
+                            <a href="#!" class="text-base uppercase">About Us</a>
+
+                            <!-- Mobile Submenu Accordion -->
+                            <div x-data="{ openSub: false }">
+                                <button @click="openSub = !openSub"
+                                    class="flex justify-between items-center text-base w-full uppercase">
+                                    Our Collections
+                                    <svg :class="{'rotate-180': openSub}" class="w-4 h-4 transform transition-transform"
+                                        fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
+                                <div x-show="openSub" x-transition class="pl-4 mt-2 space-y-2" style="display: none;">
+                                    <a href="#!" class="block text-base py-1 uppercase">UPVC Doors & Windows</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Modular Kitchen</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Wardrobe Collections</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">3D Walls</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Solid Surfaces</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Flooring Solutions</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Premium Laminates</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Architectural Hardware</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Kitchen Appliances</a>
+                                </div>
+                            </div>
+
+                            <a href="#!" class="text-base uppercase">Projects</a>
+                            <a href="#!" class="text-base uppercase">Blogs</a>
+                            <a href="#!" class="text-base uppercase">Contact Us</a>
+                            <div class="space-y-1 md:space-y-1">
+                                <p class="block text-base  transition-colors none-italic  md:text-left py-1.5 md:py-0">
+                                    <i class="fa-solid fa-location-dot"></i> 1st Floor, Virat MS, Manduwadih, Varanasi, Uttar Pradesh 221103
+                                </p>
+                                <p class="block text-base ">
+                                    <a href="mailto:admin@rajesh.agency"
+                                        class="block text-base  transition-colors  md:text-left py-1.5 md:py-0"><i
+                                            class="fa-regular fa-envelope"></i> : admin@rajesh.agency</a>
+                                </p>
+                                <p class="block text-base"><i class="fa-solid fa-phone"></i> : <a href="tel:9839029777"
+                                        class="text-base  transition-colors  md:text-left py-1.5 md:py-0">+91 98390-29777</a>
+                                </p>
+                            </div>
+                            <div class="flex space-x-2 items-center w-full text-gray-800 pb-8">
+                                <a href="https://www.facebook.com/decormastersllp/"
+                                    class="bg-white hover:text-blue-900 text-base transition w-10 h-10 shadow-xs p-1 border  rounded-full flex items-center justify-center"><i
+                                        class="fa-brands fa-facebook-f "></i></a>
+                                <a href="https://www.instagram.com/decormastersllp/"
+                                    class="bg-white hover:text-[#fd0d8a] text-base transition w-10 h-10 shadow-xs p-1 border  rounded-full flex items-center justify-center"><i
+                                        class="fa-brands fa-instagram"></i></a>
+                                <a href="https://www.linkedin.com/company/108377217/admin/dashboard/"
+                                    class="bg-white hover:text-blue-700 text-base transition w-10 h-10 shadow-xs p-1 border  rounded-full flex items-center justify-center"><i
+                                        class="fa-brands fa-linkedin"></i></a>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </header>
@@ -128,12 +207,12 @@
         <section class="w-full h-[84vh] overflow-hidden">
             <div class="swiper hero-swiper h-full">
                 <div class="swiper-wrapper">
-
+        
                     <div class="swiper-slide relative overflow-hidden">
-                        <img src="./assets/images/banner.jpg"
+                        <img src="./assets/banner/bannerKitchen.webp"
                             class="slide-bg absolute inset-0 w-full h-full object-cover">
                         <div class="absolute inset-0 bg-black/40"></div>
-
+        
                         <div class="relative z-10 h-full flex items-center px-10 md:px-24">
                             <div class="max-w-4xl">
                                 <div class="tag-box">
@@ -155,12 +234,12 @@
                             </div>
                         </div>
                     </div>
-
+        
                     <div class="swiper-slide relative overflow-hidden">
-                        <img src="./assets/images/banner-laminates.jpg"
+                        <img src="./assets/banner/bannerWalls.webp"
                             class="slide-bg absolute inset-0 w-full h-full object-cover">
                         <div class="absolute inset-0 bg-black/40"></div>
-
+        
                         <div class="relative z-10 h-full flex items-center px-10 md:px-24">
                             <div class="max-w-4xl">
                                 <div class="tag-box">
@@ -182,16 +261,16 @@
                             </div>
                         </div>
                     </div>
-
+        
                     <div class="swiper-slide relative overflow-hidden">
-                        <img src="./assets/images/banner-wardrobe.webp"
+                        <img src="./assets/banner/bannerLiving.webp"
                             class="slide-bg absolute inset-0 w-full h-full object-cover">
                         <div class="absolute inset-0 bg-black/40"></div>
-
+        
                         <div class="relative z-10 h-full flex items-center px-10 md:px-24">
                             <div class="max-w-4xl">
                                 <div class="tag-box">
-                                    <span class="anim-tag">Modular Wardrobe</span>
+                                    <span class="anim-tag">Solid Surfaces</span>
                                 </div>
                                 <h1
                                     class="anim-title text-2xl md:text-4xl xl:text-7xl font-bold text-white uppercase leading-none mb-8">
@@ -209,12 +288,11 @@
                             </div>
                         </div>
                     </div>
-
+        
                     <div class="swiper-slide relative overflow-hidden">
-                        <img src="./assets/images/banner-upvc.webp"
-                            class="slide-bg absolute inset-0 w-full h-full object-cover">
+                        <img src="./assets/banner/bannerUpvc.webp" class="slide-bg absolute inset-0 w-full h-full object-cover">
                         <div class="absolute inset-0 bg-black/40"></div>
-
+        
                         <div class="relative z-10 h-full flex items-center px-10 md:px-24">
                             <div class="max-w-4xl">
                                 <div class="tag-box">
@@ -236,7 +314,7 @@
                             </div>
                         </div>
                     </div>
-
+        
                 </div>
                 <div class="absolute bottom-10 right-10 z-50 flex gap-4">
                     <div
@@ -255,14 +333,13 @@
             </div>
         </section>
 
-        <section data-gsap="collection-section"
-            class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
+        <section data-gsap="collection-section" class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
             <div class="maximum-width mx-auto">
                 <div class="text-center">
                     <h2 data-gsap="title" class="text-4xl font-normal mb-3 tracking-wide uppercase text-green">Our
                         Signature Collections
                     </h2>
-
+        
                     <p data-gsap="text" class="text-base font-light max-w-xl mx-auto">Lorem ipsum dolor sit amet
                         consectetur adipisicing
                         elit. Facilis repudiandae delectus ad exercitationem sapiente incidunt tempore natus
@@ -281,7 +358,7 @@
                                         <div class="absolute inset-0 p-4">
                                             <div
                                                 class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+        
                                             </div>
                                         </div>
                                     </div>
@@ -305,7 +382,7 @@
                                         <div class="absolute inset-0 p-4">
                                             <div
                                                 class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+        
                                             </div>
                                         </div>
                                     </div>
@@ -329,7 +406,7 @@
                                         <div class="absolute inset-0 p-4">
                                             <div
                                                 class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+        
                                             </div>
                                         </div>
                                     </div>
@@ -353,7 +430,7 @@
                                         <div class="absolute inset-0 p-4">
                                             <div
                                                 class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+        
                                             </div>
                                         </div>
                                     </div>
@@ -377,7 +454,7 @@
                                         <div class="absolute inset-0 p-4">
                                             <div
                                                 class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+        
                                             </div>
                                         </div>
                                     </div>
@@ -401,7 +478,7 @@
                                         <div class="absolute inset-0 p-4">
                                             <div
                                                 class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+        
                                             </div>
                                         </div>
                                     </div>
@@ -425,7 +502,7 @@
                                         <div class="absolute inset-0 p-4">
                                             <div
                                                 class="h-full w-full border border-yellow opacity-0  group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+        
                                             </div>
                                         </div>
                                     </div>
@@ -442,32 +519,32 @@
                                 </div>
                             </div>
                         </div>
-
-
+        
+        
                         <!-- <div class="custom-nav-prev absolute top-[46%] left-4 z-10">
-                            <div
-                                class="group w-12 h-12 scale-100 rounded-full hover:scale-150 border border-gray-300/30 flex justify-center items-center cursor-pointer duration-150 ease-linear transition-all">
-                                <svg xmlns="http://www.w3.org/2000/svg"
-                                    class="h-6 w-6 text-gray-600 group-hover:text-black transition-all duration-300 ease-in-out"
-                                    fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-                                </svg>
-
-                            </div>
-                        </div>
-                        <div class="custom-nav-next absolute top-[46%] right-4 z-10">
-                            <div
-                                class="group w-12 h-12 scale-100 rounded-full hover:scale-150 border border-gray-300/30 flex justify-center items-center cursor-pointer duration-150 ease-linear transition-all">
-                                <svg xmlns="http://www.w3.org/2000/svg"
-                                    class="h-6 w-6 text-gray-600 group-hover:text-black transition-all duration-300 ease-in-out"
-                                    fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </div>
-                        </div> -->
+                                    <div
+                                        class="group w-12 h-12 scale-100 rounded-full hover:scale-150 border border-gray-300/30 flex justify-center items-center cursor-pointer duration-150 ease-linear transition-all">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-6 w-6 text-gray-600 group-hover:text-black transition-all duration-300 ease-in-out"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                                        </svg>
+        
+                                    </div>
+                                </div>
+                                <div class="custom-nav-next absolute top-[46%] right-4 z-10">
+                                    <div
+                                        class="group w-12 h-12 scale-100 rounded-full hover:scale-150 border border-gray-300/30 flex justify-center items-center cursor-pointer duration-150 ease-linear transition-all">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            class="h-6 w-6 text-gray-600 group-hover:text-black transition-all duration-300 ease-in-out"
+                                            fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                                        </svg>
+                                    </div>
+                                </div> -->
                     </div>
                 </div>
-
+        
             </div>
         </section>
 
@@ -527,7 +604,7 @@
                     <div data-gsap="work-card"
                         class="accordion-card group relative flex-none h-75 md:h-132 md:flex-1 md:[&.active]:flex-4 cursor-pointer overflow-hidden rounded-3xl bg-[#f3f1ec]">
                         <div class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100 scale-100 md:scale-110 group-[.active]:scale-100"
-                            style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800');">
+                            style="background-image: url('./assets/banner/bannerDining.webp');">
                         </div>
                         <div
                             class="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100">
@@ -561,7 +638,7 @@
                     <div data-gsap="work-card"
                         class="accordion-card group relative flex-none h-75 md:h-132 md:flex-1 md:[&.active]:flex-4 cursor-pointer overflow-hidden rounded-3xl bg-[#f3f1ec]">
                         <div class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100 scale-100 md:scale-110 group-[.active]:scale-100"
-                            style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800');">
+                            style="background-image: url('./assets/banner/banner.jpg');">
                         </div>
                         <div
                             class="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100">
@@ -592,7 +669,7 @@
                     <div data-gsap="work-card"
                         class="accordion-card group relative flex-none h-75 md:h-132 md:flex-1 md:[&.active]:flex-4 cursor-pointer overflow-hidden rounded-3xl bg-[#f3f1ec]">
                         <div class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100 scale-100 md:scale-110 group-[.active]:scale-100"
-                            style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800');">
+                            style="background-image: url('./assets/banner/bannerKitchen1.webp');">
                         </div>
                         <div
                             class="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100">
@@ -623,7 +700,7 @@
                     <div data-gsap="work-card"
                         class="accordion-card group relative flex-none h-75 md:h-132 md:flex-1 md:[&.active]:flex-4 cursor-pointer overflow-hidden rounded-3xl bg-[#f3f1ec]">
                         <div class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100 scale-100 md:scale-110 group-[.active]:scale-100"
-                            style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6199f7d009?auto=format&fit=crop&w=800');">
+                            style="background-image: url('./assets/banner/banner-ed1.jpg');">
                         </div>
                         <div
                             class="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100">
@@ -848,15 +925,18 @@
             </div>
         </section>
 
-        <section data-gsap="projects-section" class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
+        <section data-gsap="projects-section"
+            class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
             <div class="maximum-width mx-auto">
                 <div class="text-center">
-                    <h2 data-gsap="projects-title"  class="text-4xl font-normal mb-3 tracking-wide uppercase text-red">Spaces We Shape</h2>
-                    <p data-gsap="projects-para" class="text-base font-light max-w-xl mx-auto">A curated selection of residential and commercial
+                    <h2 data-gsap="projects-title" class="text-4xl font-normal mb-3 tracking-wide uppercase text-red">
+                        Spaces We Shape</h2>
+                    <p data-gsap="projects-para" class="text-base font-light max-w-xl mx-auto">A curated selection of
+                        residential and commercial
                         environments.</p>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 mt-12">
-                
+
                     <div data-gsap="project-item" class="group project-card">
                         <div class="overflow-hidden h-100">
                             <img src="./assets/projects/project4.jpg" alt="Residential Interior"
@@ -879,12 +959,12 @@
                             </div>
                         </div>
                     </div>
-                
+
                     <div data-gsap="project-item" class="group project-card">
                         <div class="overflow-hidden h-100">
                             <img src="./assets/projects/project5.jpg" alt="Residential Interior"
                                 class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                
+
                         </div>
                         <div data-gsap="project-info"
                             class="max-w-[90%] lg:max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
@@ -903,7 +983,7 @@
                             </div>
                         </div>
                     </div>
-                
+
                     <div data-gsap="project-item" class="group project-card">
                         <div class="overflow-hidden">
                             <img src="./assets/projects/project3.jpg" alt="Residential Interior"
@@ -926,13 +1006,13 @@
                             </div>
                         </div>
                     </div>
-                
+
                     <div data-gsap="project-item" class="group project-card">
                         <div class="overflow-hidden">
                             <img src="./assets/projects/project6.webp" alt="Residential Interior"
                                 class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
                         </div>
-                
+
                         <div data-gsap="project-info"
                             class="max-w-[90%] lg:max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
                             <div class="flex justify-between items-end">
@@ -950,7 +1030,7 @@
                             </div>
                         </div>
                     </div>
-                
+
                 </div>
 
                 <div data-gsap="project-info" class="mt-12 items-center flex justify-center">
@@ -1150,7 +1230,7 @@
                 <div class="grid lg:grid-cols-2 gap-8 lg:gap-32">
                     <div>
                         <img src="./assets/logo/cta.png" alt="" data-gsap="cta-logo">
-        
+
                         <h2 data-gsap="cta-title"
                             class="text-2xl lg:text-3xl xl:text-4xl font-normal tracking-wide mb-4 text-white">
                             Designing Spaces That Endure Time
@@ -1181,7 +1261,8 @@
                                         class="border text-sm w-full py-3 px-3 outline-none" />
                                 </div>
                                 <div data-gsap="form-field">
-                                    <textarea name="requirement" id="" class="border text-sm w-full py-3 px-3 outline-none"
+                                    <textarea name="requirement" id=""
+                                        class="border text-sm w-full py-3 px-3 outline-none"
                                         placeholder="requirement"></textarea>
                                 </div>
                                 <div data-gsap="form-field" class="items-center flex justify-center">
@@ -1190,7 +1271,7 @@
                                         Submit
                                     </button>
                                 </div>
-        
+
                             </form>
                         </div>
                     </div>
@@ -1790,58 +1871,58 @@
                     }, "-=0.5");
             }
             function initProjectsAnimation() {
-    const section = document.querySelector('[data-gsap="projects-section"]');
-    if (!section) return;
+                const section = document.querySelector('[data-gsap="projects-section"]');
+                if (!section) return;
 
-    const title = section.querySelector('[data-gsap="projects-title"]');
-    const para = section.querySelector('[data-gsap="projects-para"]');
-    const items = section.querySelectorAll('[data-gsap="project-item"]');
-    const cta = section.querySelector('[data-gsap="projects-cta"]');
+                const title = section.querySelector('[data-gsap="projects-title"]');
+                const para = section.querySelector('[data-gsap="projects-para"]');
+                const items = section.querySelectorAll('[data-gsap="project-item"]');
+                const cta = section.querySelector('[data-gsap="projects-cta"]');
 
-    const splitTitle = new SplitText(title, { type: "chars" });
+                const splitTitle = new SplitText(title, { type: "chars" });
 
-    const tl = gsap.timeline({
-        scrollTrigger: {
-            trigger: section,
-            start: "top 80%",
-            toggleActions: "play none none none"
-        }
-    });
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 80%",
+                        toggleActions: "play none none none"
+                    }
+                });
 
-    tl.from(splitTitle.chars, {
-        opacity: 0,
-        y: 40,
-        stagger: 0.02,
-        duration: 0.8,
-        ease: "power2.out"
-    })
-    .from(para, {
-        opacity: 0,
-        y: 20,
-        duration: 0.6
-    }, "-=0.4")
-    // Main project cards reveal
-    .from(items, {
-        opacity: 0,
-        y: 60,
-        stagger: 0.2,
-        duration: 1.2,
-        ease: "expo.out"
-    }, "-=0.4")
-    // The white info boxes "lift" up slightly after the image appears
-    .from(section.querySelectorAll('[data-gsap="project-info"]'), {
-        y: 20,
-        opacity: 0,
-        duration: 0.8,
-        stagger: 0.2,
-        ease: "power2.out"
-    }, "-=1.0") 
-    .from(cta, {
-        opacity: 0,
-        scale: 0.9,
-        duration: 0.6
-    }, "-=0.2");
-}
+                tl.from(splitTitle.chars, {
+                    opacity: 0,
+                    y: 40,
+                    stagger: 0.02,
+                    duration: 0.8,
+                    ease: "power2.out"
+                })
+                    .from(para, {
+                        opacity: 0,
+                        y: 20,
+                        duration: 0.6
+                    }, "-=0.4")
+                    // Main project cards reveal
+                    .from(items, {
+                        opacity: 0,
+                        y: 60,
+                        stagger: 0.2,
+                        duration: 1.2,
+                        ease: "expo.out"
+                    }, "-=0.4")
+                    // The white info boxes "lift" up slightly after the image appears
+                    .from(section.querySelectorAll('[data-gsap="project-info"]'), {
+                        y: 20,
+                        opacity: 0,
+                        duration: 0.8,
+                        stagger: 0.2,
+                        ease: "power2.out"
+                    }, "-=1.0")
+                    .from(cta, {
+                        opacity: 0,
+                        scale: 0.9,
+                        duration: 0.6
+                    }, "-=0.2");
+            }
             function initBlogSectionAnimation() {
                 const section = document.querySelector('[data-gsap="blog-section"]');
                 if (!section) return;
@@ -1890,7 +1971,7 @@
                         ease: "back.out(1.7)"
                     }, "-=0.5");
             }
-            
+
             // Initialize
             initCollectionAnimation()
             initAboutSectionAnimation();
@@ -1900,7 +1981,7 @@
             initWhySectionAnimation()
             initProjectsAnimation()
             initCtaSectionAnimation()
-            
+
             initBlogSectionAnimation()
         });
 
