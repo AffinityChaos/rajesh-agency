@@ -5,9 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rajesh Agency | Modular Kitchen </title>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap"
-        rel="stylesheet">
+    <link rel="icon" type="image/png" href="./assets/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="./assets/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+    <link rel="manifest" href="./assets/favicon/site.webmanifest" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -16,7 +19,7 @@
 </head>
 
 <body>
-    <div class="top-header py-2 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#000]">
+    <div class="hidden lg:block top-header py-2 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#000]">
         <div class="maximum-width mx-auto">
             <div class="flex justify-between items-center">
                 <div class="flex items-center">
@@ -252,13 +255,16 @@
             </div>
         </section>
 
-        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
+        <section data-gsap="collection-section"
+            class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
             <div class="maximum-width mx-auto">
                 <div class="text-center">
-                    <h2 class="text-4xl font-normal mb-3 tracking-wide uppercase text-green">Our Signature Collections
+                    <h2 data-gsap="title" class="text-4xl font-normal mb-3 tracking-wide uppercase text-green">Our
+                        Signature Collections
                     </h2>
 
-                    <p class="text-base font-light max-w-xl mx-auto">Lorem ipsum dolor sit amet consectetur adipisicing
+                    <p data-gsap="text" class="text-base font-light max-w-xl mx-auto">Lorem ipsum dolor sit amet
+                        consectetur adipisicing
                         elit. Facilis repudiandae delectus ad exercitationem sapiente incidunt tempore natus
                         perferendis!</p>
                 </div>
@@ -266,7 +272,7 @@
                     <div class="swiper collection-swiper h-auto">
                         <div class="swiper-wrapper">
                             <!-- Slides -->
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
                                     <div class="overflow-hidden aspect-5/6 relative">
                                         <img src="./assets/images/collection-upvc.webp"
@@ -291,7 +297,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
                                     <div class="overflow-hidden aspect-5/6 relative">
                                         <img src="./assets/images/collection-kitchen.jpg" alt=""
@@ -315,7 +321,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
                                     <div class="overflow-hidden aspect-5/6 relative">
                                         <img src="./assets/images/collection-wardrobe.jpeg" alt=""
@@ -339,7 +345,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
                                     <div class="overflow-hidden aspect-5/6 relative">
                                         <img src="./assets/images/collection-3dWalls.webp" alt=""
@@ -363,7 +369,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
                                     <div class="overflow-hidden aspect-5/6 relative">
                                         <img src="./assets/images/collection-flooring.jpg" alt=""
@@ -387,7 +393,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
                                     <div class="overflow-hidden aspect-5/6 relative">
                                         <img src="./assets/images/collection-3dWalls1.webp" alt=""
@@ -411,7 +417,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
                                     <div class="overflow-hidden aspect-5/6 relative">
                                         <img src="./assets/images/collection-hardware.webp" alt=""
@@ -464,7 +470,8 @@
 
             </div>
         </section>
-        <section
+
+        <section data-gsap="about-section"
             class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16 h-[90vh] flex items-center bg-center bg-no-repeat"
             style="background-image: url('./assets/images/welcome-bg.jpg');">
             <div class="maximum-width mx-auto ">
@@ -472,11 +479,12 @@
 
                     <!-- Text -->
                     <div class="">
-                        <h2 class="text-3xl xl:text-4xl font-normal tracking-wide mb-3 text-green uppercase">
+                        <h2 data-gsap="about-title"
+                            class="text-3xl xl:text-4xl font-normal tracking-wide mb-3 text-green uppercase">
                             Design-led. Detail-driven.
                         </h2>
 
-                        <p class="text-base font-light leading-relaxed">
+                        <p data-gsap="about-para" class="text-base font-light leading-relaxed">
                             At Rajesh Agency, we approach interiors as architecture — not decoration.
                             <br><br>
                             Every space is shaped through material intelligence, proportion, and precision.
@@ -487,7 +495,7 @@
 
                     <!-- Image -->
                     <div class="overflow-hidden ">
-                        <div class="w-[90%] p-4 bg-white">
+                        <div data-gsap="about-img-box" class="w-[90%] p-4 bg-white">
                             <img src="./assets/images/about.png" alt="Design philosophy"
                                 class="w-full h-full object-cover">
                         </div>
@@ -497,17 +505,18 @@
             </div>
 
         </section>
-        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
+        <section data-gsap="work-section"
+            class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
             <div class="maximum-width mx-auto">
 
                 <div class="max-w-2xl text-center mx-auto">
-                    <span
+                    <span data-gsap="work-sub"
                         class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none">Since
                         1986</span>
-                    <h2 class="text-4xl font-normal tracking-wide uppercase mb-4 text-green">
+                    <h2 data-gsap="work-title" class="text-4xl font-normal tracking-wide uppercase mb-4 text-green">
                         How We Work
                     </h2>
-                    <p class="text-base font-light text-black">
+                    <p data-gsap="work-para" class="text-base font-light text-black">
                         A structured, transparent process that transforms ideas into refined,
                         functional spaces — executed with precision at every step.
                     </p>
@@ -515,7 +524,7 @@
 
                 <div id="accordion-container" class="flex flex-col md:flex-row gap-4 w-full mt-12">
 
-                    <div
+                    <div data-gsap="work-card"
                         class="accordion-card group relative flex-none h-75 md:h-132 md:flex-1 md:[&.active]:flex-4 cursor-pointer overflow-hidden rounded-3xl bg-[#f3f1ec]">
                         <div class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100 scale-100 md:scale-110 group-[.active]:scale-100"
                             style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800');">
@@ -525,7 +534,7 @@
                         </div>
 
                         <span
-                            class="absolute top-6 left-6 md:top-8 md:left-8 text-[#b58e58] font-bold text-lg z-10">01</span>
+                            class="absolute top-6 left-6 md:top-8 md:left-8 text-red font-bold text-5xl xl:text-8xl z-10 opacity-50 group-[.active]:scale-50 transition-all duration-500 ease-linear">01</span>
 
                         <h3
                             class="hidden md:block absolute bottom-12 left-1/2 -translate-x-1/2 rotate-180 [writing-mode:vertical-rl] text-2xl font-medium text-[#332d2b] transition-opacity duration-300 group-[.active]:opacity-0">
@@ -533,7 +542,7 @@
 
                         <div
                             class="absolute bottom-6 left-6 right-6 md:bottom-10 md:left-10 md:right-10 text-white transition-all duration-500 opacity-100 md:opacity-0 translate-y-0 md:translate-y-8 group-[.active]:opacity-100 group-[.active]:translate-y-0">
-                            <div class="flex justify-between items-center">
+                            <div class="flex flex-col lg:flex-row items-start justify-between lg:items-center">
                                 <div>
                                     <h3 class="text-2xl font-semibold mb-2">Understand the Space</h3>
                                     <p class="text-sm text-gray-200 max-w-md mb-4 leading-relaxed">We begin by
@@ -542,14 +551,14 @@
                                         space, lifestyle, and intent — translating requirements into clarity.</p>
                                 </div>
                                 <div
-                                    class="w-10 h-10 bg-[#b58e58]/90 rounded-full flex items-center justify-center text-white">
+                                    class="w-10 h-10 bg-red rounded-full flex items-center justify-center text-white opacity-80">
                                     <i class="fa-solid fa-arrow-left rotate-135"></i>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <div
+                    <div data-gsap="work-card"
                         class="accordion-card group relative flex-none h-75 md:h-132 md:flex-1 md:[&.active]:flex-4 cursor-pointer overflow-hidden rounded-3xl bg-[#f3f1ec]">
                         <div class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100 scale-100 md:scale-110 group-[.active]:scale-100"
                             style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800');">
@@ -558,13 +567,13 @@
                             class="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100">
                         </div>
                         <span
-                            class="absolute top-6 left-6 md:top-8 md:left-8 text-[#b58e58] font-bold text-lg z-10">02</span>
+                            class="absolute top-6 left-6 md:top-8 md:left-8 text-red font-bold text-5xl xl:text-8xl z-10 opacity-50 group-[.active]:scale-50 transition-all duration-500 ease-linear">02</span>
                         <h3
                             class="hidden md:block absolute bottom-12 left-1/2 -translate-x-1/2 rotate-180 [writing-mode:vertical-rl] text-2xl font-medium text-[#332d2b] transition-opacity duration-300 group-[.active]:opacity-0">
                             Design & Material Strategy</h3>
                         <div
                             class="absolute bottom-6 left-6 right-6 md:bottom-10 md:left-10 md:right-10 text-white transition-all duration-500 opacity-100 md:opacity-0 translate-y-0 md:translate-y-8 group-[.active]:opacity-100 group-[.active]:translate-y-0">
-                            <div class="flex justify-between items-center">
+                            <div class="flex flex-col lg:flex-row items-start justify-between lg:items-center">
                                 <div>
                                     <h3 class="text-2xl font-semibold mb-2">Design & Material Strategy</h3>
                                     <p class="text-sm text-gray-200 max-w-md mb-4 leading-relaxed">Layouts, finishes,
@@ -573,14 +582,14 @@
                                         are curated with material intelligence and proportion in mind.</p>
                                 </div>
                                 <div
-                                    class="w-10 h-10 bg-[#b58e58]/90 rounded-full flex items-center justify-center text-white">
+                                    class="w-10 h-10 bg-red rounded-full flex items-center justify-center text-white opacity-80">
                                     <i class="fa-solid fa-arrow-left rotate-135"></i>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <div
+                    <div data-gsap="work-card"
                         class="accordion-card group relative flex-none h-75 md:h-132 md:flex-1 md:[&.active]:flex-4 cursor-pointer overflow-hidden rounded-3xl bg-[#f3f1ec]">
                         <div class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100 scale-100 md:scale-110 group-[.active]:scale-100"
                             style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800');">
@@ -589,13 +598,13 @@
                             class="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100">
                         </div>
                         <span
-                            class="absolute top-6 left-6 md:top-8 md:left-8 text-[#b58e58] font-bold text-lg z-10">03</span>
+                            class="absolute top-6 left-6 md:top-8 md:left-8 text-red font-bold text-5xl xl:text-8xl z-10 opacity-50 group-[.active]:scale-50 transition-all duration-500 ease-linear">03</span>
                         <h3
                             class="hidden md:block absolute bottom-12 left-1/2 -translate-x-1/2 rotate-180 [writing-mode:vertical-rl] text-2xl font-medium text-[#332d2b] transition-opacity duration-300 group-[.active]:opacity-0">
                             Precision Execution</h3>
                         <div
                             class="absolute bottom-6 left-6 right-6 md:bottom-10 md:left-10 md:right-10 text-white transition-all duration-500 opacity-100 md:opacity-0 translate-y-0 md:translate-y-8 group-[.active]:opacity-100 group-[.active]:translate-y-0">
-                            <div class="flex justify-between items-center">
+                            <div class="flex flex-col lg:flex-row items-start justify-between lg:items-center">
                                 <div>
                                     <h3 class="text-2xl font-semibold mb-2">Precision Execution</h3>
                                     <p class="text-sm text-gray-200 max-w-md mb-4 leading-relaxed">Our teams execute
@@ -604,14 +613,14 @@
                                         coordination, and respect for design integrity.</p>
                                 </div>
                                 <div
-                                    class="w-10 h-10 bg-[#b58e58]/90 rounded-full flex items-center justify-center text-white">
+                                    class="w-10 h-10 bg-red rounded-full flex items-center justify-center text-white opacity-80">
                                     <i class="fa-solid fa-arrow-left rotate-135"></i>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <div
+                    <div data-gsap="work-card"
                         class="accordion-card group relative flex-none h-75 md:h-132 md:flex-1 md:[&.active]:flex-4 cursor-pointer overflow-hidden rounded-3xl bg-[#f3f1ec]">
                         <div class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100 scale-100 md:scale-110 group-[.active]:scale-100"
                             style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6199f7d009?auto=format&fit=crop&w=800');">
@@ -620,13 +629,13 @@
                             class="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent transition-opacity duration-700 opacity-100 md:opacity-0 group-[.active]:opacity-100">
                         </div>
                         <span
-                            class="absolute top-6 left-6 md:top-8 md:left-8 text-[#b58e58] font-bold text-lg z-10">04</span>
+                            class="absolute top-6 left-6 md:top-8 md:left-8 text-red font-bold text-5xl xl:text-8xl z-10 opacity-50 group-[.active]:scale-50 transition-all duration-500 ease-linear">04</span>
                         <h3
                             class="hidden md:block absolute bottom-12 left-1/2 -translate-x-1/2 rotate-180 [writing-mode:vertical-rl] text-2xl font-medium text-[#332d2b] transition-opacity duration-300 group-[.active]:opacity-0">
                             Handover & Support</h3>
                         <div
                             class="absolute bottom-6 left-6 right-6 md:bottom-10 md:left-10 md:right-10 text-white transition-all duration-500 opacity-100 md:opacity-0 translate-y-0 md:translate-y-8 group-[.active]:opacity-100 group-[.active]:translate-y-0">
-                            <div class="flex justify-between items-center">
+                            <div class="flex flex-col lg:flex-row items-start justify-between lg:items-center">
                                 <div>
                                     <h3 class="text-2xl font-semibold mb-2">Handover & Support</h3>
                                     <p class="text-sm text-gray-200 max-w-md mb-4 leading-relaxed">Final walkthroughs,
@@ -635,7 +644,7 @@
                                         continued support ensure a seamless finish.</p>
                                 </div>
                                 <div
-                                    class="w-10 h-10 bg-[#b58e58]/90 rounded-full flex items-center justify-center text-white">
+                                    class="w-10 h-10 bg-red rounded-full flex items-center justify-center text-white opacity-80">
                                     <i class="fa-solid fa-arrow-left rotate-135"></i>
                                 </div>
                             </div>
@@ -645,37 +654,41 @@
                 </div>
             </div>
         </section>
-        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
+        <section data-gsap="metrics-section"
+            class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
             <div class="maximum-width mx-auto">
                 <!-- Metrics Grid -->
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-16 text-center justify-center ">
 
                     <!-- Metric 1 -->
                     <div>
-                        <div class="text-5xl xl:text-6xl font-light  tracking-tight mb-2 text-red">
-                            20+
+                        <div class="text-5xl xl:text-8xl font-normal  tracking-tight mb-4 text-red">
+                            <span data-gsap="counter">20</span>+
                         </div>
-                        <div class="text-sm uppercase font-normal tracking-[0.25em] opacity-60">
+                        <div data-gsap="metric-label"
+                            class="text-sm uppercase font-normal tracking-[0.25em] opacity-60">
                             Years of Experience
                         </div>
                     </div>
 
                     <!-- Metric 2 -->
                     <div>
-                        <div class="text-5xl xl:text-6xl font-light tracking-tight mb-2 text-red">
-                            500+
+                        <div class="text-5xl xl:text-8xl font-normal tracking-tight mb-4 text-red">
+                            <span data-gsap="counter">500</span>+
                         </div>
-                        <div class="text-sm uppercase font-normal tracking-[0.25em] opacity-60">
+                        <div data-gsap="metric-label"
+                            class="text-sm uppercase font-normal tracking-[0.25em] opacity-60">
                             Projects Delivered
                         </div>
                     </div>
 
                     <!-- Metric 3 -->
                     <div>
-                        <div class="text-5xl xl:text-6xl font-light tracking-tight mb-2 text-red">
-                            15+
+                        <div class="text-5xl xl:text-8xl font-normal tracking-tight mb-4 text-red">
+                            <span data-gsap="counter">15</span>+
                         </div>
-                        <div class="text-sm uppercase font-normal tracking-[0.25em] opacity-60">
+                        <div data-gsap="metric-label"
+                            class="text-sm uppercase font-normal tracking-[0.25em] opacity-60">
                             Trusted Brands
                         </div>
                     </div>
@@ -687,15 +700,19 @@
 
 
 
-        <section class="w-full bg-fixed bg-center bg-no-repeat bg-cover relative overflow-hidden xl:h-[80vh]"
+        <section data-gsap="partner-section"
+            class="w-full bg-fixed bg-center bg-no-repeat bg-cover relative overflow-hidden h-[90vh] xl:h-[80vh]"
             style="background-image: url('./assets/images/partner-banner.jpg');">
             <div class="absolute inset-0 bg-black/40"></div>
-            <div class="relative z-1 py-10 lg:py-12 xl:pt-28 xl:pb-20 3xl:pt-28 px-2 md:px-3 lg:px-12 xl:px-16">
+            <div class="relative z-1 py-10 pb-20  lg:py-12 xl:pt-28 xl:pb-20 3xl:pt-28 px-2 md:px-3 lg:px-12 xl:px-16">
                 <div class="flex flex-col justify-center items-center h-full">
                     <div class="max-w-2xl text-center mx-auto mt-12">
-                        <h2 class="text-4xl font-normal mb-3 tracking-wide uppercase text-shadow text-white">Our Trusted Brands
+                        <h2 data-gsap="partner-title"
+                            class="text-4xl font-normal mb-3 tracking-wide uppercase text-shadow text-white">Our Trusted
+                            Brands
                         </h2>
-                        <p class="text-base font-light text-white">Lorem ipsum dolor, sit amet consectetur
+                        <p data-gsap="partner-para" class="text-base font-light text-white">Lorem ipsum dolor, sit amet
+                            consectetur
                             adipisicing elit. Maxime, officia! Maiores culpa eius laboriosam odit eum, aliquid
                             necessitatibus.</p>
                     </div>
@@ -755,16 +772,17 @@
                 </div>
             </div>
         </section>
-        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16 h-[90vh] flex items-center"
+        <section data-gsap="why-section"
+            class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16 xl:h-[90vh] flex items-center"
             style="background: linear-gradient(180deg, #dc3545, #41303e)">
             <div class="maximum-width mx-auto">
 
-                <!-- Section Header -->
                 <div class="text-center">
-                    <h2 class="text-2xl lg:text-3xl xl:text-4xl font-normal tracking-wide mb-4 text-white">
+                    <h2 data-gsap="why-title"
+                        class="text-2xl lg:text-3xl xl:text-4xl font-normal tracking-wide mb-4 text-white">
                         Why Rajesh Agency
                     </h2>
-                    <p class="text-base font-light text-white">
+                    <p data-gsap="why-para" class="text-base font-light text-white">
                         A practice built on clarity, coordination, and long-term thinking.
                     </p>
                 </div>
@@ -773,9 +791,9 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-4 gap-x-10 gap-y-20 mt-12">
 
                     <!-- Item -->
-                    <div class="text-white flex justify-center items-center flex-col text-center">
+                    <div data-gsap="why-item" class="text-white flex justify-center items-center flex-col text-center">
                         <div class="mb-3">
-                            <img src="./assets/logo/design-led-thinking.png" alt="" class="lg:h-24 xl:h-32">
+                            <img src="./assets/logo/design-led-thinking.png" alt="" class="h-24 xl:h-32">
                         </div>
                         <h3 class="text-xl font-normal tracking-wide mb-3">
                             Design-Led Thinking
@@ -786,22 +804,22 @@
                         </p>
                     </div>
 
-                    <div class="text-white flex justify-center items-center flex-col text-center">
+                    <div data-gsap="why-item" class="text-white flex justify-center items-center flex-col text-center">
                         <div class="mb-3">
-                            <img src="./assets/logo/multi-category-expertise.png" alt="" class="lg:h-24 xl:h-32">
+                            <img src="./assets/logo/multi-category-expertise.png" alt="" class="h-24 xl:h-32">
                         </div>
                         <h3 class="text-xl font-normal tracking-wide mb-3">
                             Multi-Category Expertise
                         </h3>
-                        <p class="lg:text-sm xl:text-base font-light">
+                        <p class="text-sm xl:text-base font-light">
                             From kitchens and wardrobes to doors, surfaces, and hardware, we deliver one cohesive
                             interior system.
                         </p>
                     </div>
 
-                    <div class="text-white flex justify-center items-center flex-col text-center">
+                    <div data-gsap="why-item" class="text-white flex justify-center items-center flex-col text-center">
                         <div class="mb-3">
-                            <img src="./assets/logo/execution-discipline.png" alt="" class="lg:h-24 xl:h-32">
+                            <img src="./assets/logo/execution-discipline.png" alt="" class="h-24 xl:h-32">
                         </div>
                         <h3 class="text-xl font-normal tracking-wide mb-3">
                             Execution Discipline
@@ -812,9 +830,9 @@
                         </p>
                     </div>
 
-                    <div class=" text-white flex justify-center items-center flex-col text-center">
+                    <div data-gsap="why-item" class=" text-white flex justify-center items-center flex-col text-center">
                         <div class="mb-3">
-                            <img src="./assets/logo/long-term-partnership.png" alt="" class="lg:h-24 xl:h-32">
+                            <img src="./assets/logo/long-term-partnership.png" alt="" class="h-24 xl:h-32">
                         </div>
                         <h3 class="text-xl font-normal tracking-wide mb-3">
                             Long-Term Partnership
@@ -830,22 +848,22 @@
             </div>
         </section>
 
-        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
+        <section data-gsap="projects-section" class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
             <div class="maximum-width mx-auto">
                 <div class="text-center">
-                    <h2 class="text-4xl font-normal mb-3 tracking-wide uppercase text-red">Spaces We Shape</h2>
-                    <p class="text-base font-light max-w-xl mx-auto">A curated selection of residential and commercial
+                    <h2 data-gsap="projects-title"  class="text-4xl font-normal mb-3 tracking-wide uppercase text-red">Spaces We Shape</h2>
+                    <p data-gsap="projects-para" class="text-base font-light max-w-xl mx-auto">A curated selection of residential and commercial
                         environments.</p>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12">
-
-                    <!-- Project Card -->
-                    <div class="group project-card">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 mt-12">
+                
+                    <div data-gsap="project-item" class="group project-card">
                         <div class="overflow-hidden h-100">
                             <img src="./assets/projects/project4.jpg" alt="Residential Interior"
                                 class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
                         </div>
-                        <div class="max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
+                        <div data-gsap="project-info"
+                            class="max-w-[90%] lg:max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
                             <div class="flex justify-between items-end">
                                 <div>
                                     <h3 class="text-xl font-normal tracking-wide mb-1 text-red">
@@ -861,15 +879,15 @@
                             </div>
                         </div>
                     </div>
-
-                    <!-- Repeat -->
-                    <div class="group project-card">
+                
+                    <div data-gsap="project-item" class="group project-card">
                         <div class="overflow-hidden h-100">
                             <img src="./assets/projects/project5.jpg" alt="Residential Interior"
                                 class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-
+                
                         </div>
-                        <div class="max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
+                        <div data-gsap="project-info"
+                            class="max-w-[90%] lg:max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
                             <div class="flex justify-between items-end">
                                 <div>
                                     <h3 class="text-xl font-normal tracking-wide mb-1 text-red">
@@ -885,13 +903,14 @@
                             </div>
                         </div>
                     </div>
-
-                    <div class="group project-card">
+                
+                    <div data-gsap="project-item" class="group project-card">
                         <div class="overflow-hidden">
                             <img src="./assets/projects/project3.jpg" alt="Residential Interior"
                                 class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
                         </div>
-                        <div class="max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
+                        <div data-gsap="project-info"
+                            class="max-w-[90%] lg:max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
                             <div class="flex justify-between items-end">
                                 <div>
                                     <h3 class="text-xl font-normal tracking-wide mb-1 text-red">
@@ -907,14 +926,15 @@
                             </div>
                         </div>
                     </div>
-
-                    <div class="group project-card">
+                
+                    <div data-gsap="project-item" class="group project-card">
                         <div class="overflow-hidden">
                             <img src="./assets/projects/project6.webp" alt="Residential Interior"
                                 class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
                         </div>
-
-                        <div class="max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
+                
+                        <div data-gsap="project-info"
+                            class="max-w-[90%] lg:max-w-xl bg-white p-4 -translate-y-8 mx-auto border border-gray-200/10">
                             <div class="flex justify-between items-end">
                                 <div>
                                     <h3 class="text-xl font-normal tracking-wide mb-1 text-red">
@@ -930,10 +950,10 @@
                             </div>
                         </div>
                     </div>
-
+                
                 </div>
 
-                <div class="mt-12 items-center flex justify-center">
+                <div data-gsap="project-info" class="mt-12 items-center flex justify-center">
                     <a href="/projects"
                         class="inline-flex items-center justify-center  px-10 py-4 text-sm uppercase tracking-widest bg-red hover:bg-black text-white hover:text-white transition-all duration-300">
                         View All Projects
@@ -942,7 +962,7 @@
             </div>
         </section>
         <!-- TESTIMONIALS PARALLAX SECTION -->
-        <section class="w-full bg-fixed bg-center bg-cover relative"
+        <section class="w-full bg-fixed bg-center bg-cover relative h-[70vh] xl:h-[90vh]"
             style="background-image: url('./assets/images/banner-3d.webp');">
 
             <!-- Overlay -->
@@ -950,7 +970,7 @@
 
             <div class="relative z-10 py-16 lg:py-20 xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
 
-                <div class="maximum-width mx-aut0">
+                <div class="maximum-width mx-auto xl:mt-12 ">
 
                     <!-- Section Header -->
                     <div class="max-w-2xl mb-12 text-white mx-auto text-center">
@@ -1123,54 +1143,54 @@
                 </div>
             </div>
         </section>
-        <section
-            class="h-screen w-full py-10 md:py-12 lg:py-12 xl:py-20 2xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16 bg-background"
+        <section data-gsap="cta-section"
+            class="xl:h-screen w-full py-10 md:py-12 lg:py-12 xl:py-20 2xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16 bg-background"
             style="background: linear-gradient(180deg, #dc3545, #41303e);">
             <div class="maximum-width mx-auto">
-                <div class="grid lg:grid-cols-2 gap-32">
+                <div class="grid lg:grid-cols-2 gap-8 lg:gap-32">
                     <div>
-                        <img src="./assets/logo/cta.png" alt="">
-
-                        <h2 class="text-2xl lg:text-3xl xl:text-4xl font-normal tracking-wide mb-4 text-white">
+                        <img src="./assets/logo/cta.png" alt="" data-gsap="cta-logo">
+        
+                        <h2 data-gsap="cta-title"
+                            class="text-2xl lg:text-3xl xl:text-4xl font-normal tracking-wide mb-4 text-white">
                             Designing Spaces That Endure Time
                         </h2>
-                        <p class="text-base font-light text-white">
+                        <p data-gsap="cta-para" class="text-base font-light text-white">
                             We design and execute interior spaces with clarity, craftsmanship, and long-term value —
                             balancing aesthetics with precision.
                         </p>
                     </div>
-                    <div class="">
-                        <div class="py-12 px-10 rounded-xl bg-white max-w-md mx-auto">
+                    <div data-gsap="cta-form-wrapper">
+                        <div data-gsap="cta-form-card" class="py-12 px-10 rounded-xl bg-white max-w-md mx-auto">
                             <h3 class="text-center text-3xl">Get Quote</h3>
                             <form action="" class="mt-6 space-y-4">
-                                <div>
+                                <div data-gsap="form-field">
                                     <input type="text" placeholder="Enter Name"
                                         class="border text-sm w-full py-3 px-3 outline-none" />
                                 </div>
-                                <div>
+                                <div data-gsap="form-field">
                                     <input type="tel" placeholder="Enter Phone"
                                         class="border text-sm w-full py-3 px-3 outline-none" />
                                 </div>
-                                <div>
+                                <div data-gsap="form-field">
                                     <input type="email" placeholder="Enter Email"
                                         class="border text-sm w-full py-3 px-3 outline-none" />
                                 </div>
-                                <div>
+                                <div data-gsap="form-field">
                                     <input type="text" placeholder="Enter Address"
                                         class="border text-sm w-full py-3 px-3 outline-none" />
                                 </div>
-                                <div>
-                                    <textarea name="requirement" id=""
-                                        class="border text-sm w-full py-3 px-3 outline-none"
+                                <div data-gsap="form-field">
+                                    <textarea name="requirement" id="" class="border text-sm w-full py-3 px-3 outline-none"
                                         placeholder="requirement"></textarea>
                                 </div>
-                                <div class="items-center flex justify-center">
+                                <div data-gsap="form-field" class="items-center flex justify-center">
                                     <button
                                         class="w-full items-center justify-center  px-10 py-4 text-sm uppercase tracking-widest bg-red hover:bg-black text-white hover:text-white transition-all duration-300">
                                         Submit
                                     </button>
                                 </div>
-
+        
                             </form>
                         </div>
                     </div>
@@ -1178,17 +1198,17 @@
             </div>
         </section>
 
-        <!-- BLOG SECTION -->
-        <section class="w-full py-14 lg:py-18 xl:py-22">
+        <section data-gsap="blog-section" class="w-full py-14 lg:py-18 xl:py-22">
             <div class="maximum-width mx-auto px-2 md:px-3 lg:px-12 xl:px-16">
 
                 <!-- Section Header -->
                 <div class="max-w-2xl text-center mx-auto">
-                    <h2 class="text-2xl lg:text-3xl xl:text-4xl font-normal tracking-wide text-green">
+                    <h2 data-gsap="blog-title"
+                        class="text-2xl lg:text-3xl xl:text-4xl font-normal tracking-wide text-green">
                         Design Insights & Guides
                     </h2>
 
-                    <p class="mt-4 text-sm lg:text-base text-black leading-relaxed">
+                    <p data-gsap="blog-para" class="mt-4 text-sm lg:text-base text-black leading-relaxed">
                         Expert tips, material guides, and practical knowledge to help you make confident interior
                         decisions.
                     </p>
@@ -1198,7 +1218,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
 
                     <!-- Blog Card -->
-                    <article class="group bg-white overflow-hidden border border-gray-300/20">
+                    <article data-gsap="blog-card" class="group bg-white overflow-hidden border border-gray-300/20">
                         <div class="overflow-hidden">
                             <img src="./assets/blogs/blog1.jpg" alt="Modular Kitchen Guide"
                                 class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105">
@@ -1225,7 +1245,7 @@
                     </article>
 
                     <!-- Blog Card -->
-                    <article class="group bg-white overflow-hidden border border-gray-300/20">
+                    <article data-gsap="blog-card" class="group bg-white overflow-hidden border border-gray-300/20">
                         <div class="overflow-hidden">
                             <img src="./assets/blogs/blog2.png" alt="uPVC Windows Benefits"
                                 class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105">
@@ -1252,7 +1272,7 @@
                     </article>
 
                     <!-- Blog Card -->
-                    <article class="group bg-white overflow-hidden border border-gray-300/20">
+                    <article data-gsap="blog-card" class="group bg-white overflow-hidden border border-gray-300/20">
                         <div class="overflow-hidden">
                             <img src="./assets/blogs/blog3.avif" alt="Wardrobe Finish Selection"
                                 class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105">
@@ -1280,7 +1300,7 @@
                 </div>
 
                 <!-- CTA -->
-                <div class="mt-12 flex justify-center items-center w-full">
+                <div data-gsap="blog-cta" class="mt-12 flex justify-center items-center w-full">
                     <a href="/blog"
                         class="inline-flex items-center justify-center  px-10 py-4 text-sm uppercase tracking-widest bg-red hover:bg-black text-white hover:text-white transition-all duration-300">
                         View All Articles
@@ -1395,9 +1415,16 @@
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="./js/gsap.min.js"></script>
     <script src="./js/SplitText.min.js"></script>
+    <script src="./js/ScrollTrigger.min.js"></script>
 
     <script>
-        gsap.registerPlugin(SplitText);
+        // 1. Prevent the browser from jumping around during refresh
+        if (history.scrollRestoration) {
+            history.scrollRestoration = 'manual';
+        }
+
+        window.scrollTo(0, 0);
+        gsap.registerPlugin(SplitText, ScrollTrigger);
 
         document.addEventListener('DOMContentLoaded', () => {
 
@@ -1411,6 +1438,38 @@
                     slideChangeTransitionStart: function () { animate(this); }
                 }
             });
+            const collectinSwiper = new Swiper('.collection-swiper', {
+                loop: true,
+                centeredSlides: true,
+
+                speed: 4000, // higher = smoother & slower continuous movement
+
+
+
+                freeMode: true,
+                freeModeMomentum: false,
+
+                slidesPerView: 1.2,
+                spaceBetween: 24,
+
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2.5,
+                    },
+                    1024: {
+                        slidesPerView: 3.5,
+                    },
+                    1280: {
+                        slidesPerView: 4,
+                        spaceBetween: 30,
+                    },
+                },
+                autoplay: {
+                    delay: 0,
+                    disableOnInteraction: false,
+                },
+                grabCursor: true,
+            });
 
             function animate(instance) {
                 const slide = instance.slides[instance.activeIndex];
@@ -1419,29 +1478,25 @@
                 const desc = slide.querySelector('.anim-desc');
                 const btn = slide.querySelector('.anim-btn');
 
-                // 1. Create SplitText instances
-                // type: "chars, lines" handles both the letters and the line-level mask
                 const tagSplit = new SplitText(tagEl, { type: "chars, lines", linesClass: "overflow-hidden" });
                 const titleSplit = new SplitText(titleEl, { type: "chars, lines", linesClass: "overflow-hidden" });
 
                 const tl = gsap.timeline();
 
-                // 2. Set starting points for fade-in elements
                 gsap.set([desc, btn], { opacity: 0, y: 20 });
 
-                // 3. Animation Sequence
                 tl.from(tagSplit.chars, {
-                    yPercent: 100, // Moves characters 100% down relative to themselves
-                    duration: 0.7,
+                    yPercent: 100,
+                    duration: 0.8,
                     stagger: 0.03,
                     ease: "power4.out"
                 })
                     .from(titleSplit.chars, {
                         yPercent: 100,
-                        duration: 0.8,
+                        duration: 1,
                         stagger: 0.02,
                         ease: "expo.out"
-                    }, "-=0.5") // Overlap with previous animation
+                    }, "-=0.5")
                     .to([desc, btn], {
                         opacity: 1,
                         y: 0,
@@ -1449,45 +1504,412 @@
                         stagger: 0.1
                     }, "-=0.4");
             }
+
+            function initCollectionAnimation() {
+                gsap.registerPlugin(ScrollTrigger, SplitText);
+
+                const section = document.querySelector('[data-gsap="collection-section"]');
+                if (!section) return;
+
+                const title = section.querySelector('[data-gsap="title"]');
+                const text = section.querySelector('[data-gsap="text"]');
+                const slides = section.querySelectorAll('.swiper-slide-active, .swiper-slide-next, .swiper-slide');
+
+                const splitTitle = new SplitText(title, { type: "words, chars" });
+
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 80%",
+                    }
+                });
+
+                tl.from(splitTitle.chars, {
+                    opacity: 0,
+                    y: 80,
+                    rotateX: -90,
+                    stagger: 0.02,
+                    duration: 0.8,
+                    ease: "power2.out"
+                })
+                    .from(text, {
+                        opacity: 0,
+                        duration: 0.6
+                    }, "-=0.4");
+            }
+
+            function initAboutSectionAnimation() {
+                const section = document.querySelector('[data-gsap="about-section"]');
+                if (!section) return;
+
+                const title = section.querySelector('[data-gsap="about-title"]');
+                const para = section.querySelector('[data-gsap="about-para"]');
+                const imgBox = section.querySelector('[data-gsap="about-img-box"]');
+
+                // Split title into words/lines for a smooth reveal
+                const splitTitle = new SplitText(title, { type: "words, chars" });
+
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 70%", // Trigger when section is 70% from top
+                        toggleActions: "play none none reverse"
+                    }
+                });
+
+                tl.from(splitTitle.chars, {
+                    opacity: 0,
+                    x: -20,
+                    stagger: 0.02,
+                    duration: 0.8,
+                    ease: "power2.out"
+                })
+                    .from(para, {
+                        opacity: 0,
+                        y: 20,
+                        duration: 0.8,
+                        ease: "power2.out"
+                    }, "-=0.2")
+                    .from(imgBox, {
+                        scaleX: 0,             // Start with 0 width (scaled)
+                        transformOrigin: "right center", // Anchor the growth to the left side
+                        opacity: 0,
+                        duration: 0.8,         // Slightly longer looks better for expansion
+                        ease: "expo.out",
+                        clearProps: "transform" // Important: removes the scale after so hover effects still work
+                    }, "-=0.2");
+            }
+            function initWorkSectionAnimation() {
+                const section = document.querySelector('[data-gsap="work-section"]');
+                if (!section) return;
+
+                const subText = section.querySelector('[data-gsap="work-sub"]');
+                const title = section.querySelector('[data-gsap="work-title"]');
+                const para = section.querySelector('[data-gsap="work-para"]');
+                const cards = section.querySelectorAll('[data-gsap="work-card"]');
+
+                const splitTitle = new SplitText(title, { type: "words, chars" });
+
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 75%",
+                        toggleActions: "play none none reverse"
+                    }
+                });
+
+                tl.from(subText, {
+                    opacity: 0,
+                    y: -20,
+                    duration: 0.5
+                })
+                    .from(splitTitle.chars, {
+                        opacity: 0,
+                        y: 80,
+                        stagger: 0.03,
+                        duration: 1,
+                        ease: "power2.out"
+                    }, "-=0.2")
+                    .from(para, {
+                        opacity: 0,
+                        y: 80,
+                        duration: 0.6
+                    }, "-=0.4")
+                    .from(cards, {
+                        opacity: 0,
+                        y: 40,
+                        scale: 0.95,
+                        stagger: 0.2,
+                        duration: 0.8,
+                        ease: "back.out(1.4)"
+                    }, "-=0.4");
+            }
+            function initMetricsAnimation() {
+                const section = document.querySelector('[data-gsap="metrics-section"]');
+                if (!section) return;
+
+                const counters = section.querySelectorAll('[data-gsap="counter"]');
+                const labels = section.querySelectorAll('[data-gsap="metric-label"]');
+
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 85%",
+                        toggleActions: "play none none reverse"
+                    }
+                });
+
+                // 1. Fade in all labels together
+                tl.from(labels, {
+                    opacity: 0,
+                    y: 40,
+                    duration: 0.6,
+                    ease: "power2.out"
+                });
+
+                // 2. Animate all numbers starting AT THE SAME TIME
+                counters.forEach((counter, index) => {
+                    const targetValue = parseInt(counter.innerText);
+
+                    tl.from(counter, {
+                        innerText: 0,
+                        duration: 2,
+                        ease: "power2.out",
+                        snap: { innerText: 1 },
+                        onUpdate: function () {
+                            counter.innerHTML = Math.ceil(this.targets()[0].innerText);
+                        }
+                    }, index === 0 ? "-=0.2" : "<");
+                    // "<" tells GSAP to start this tween at the same time as the previous one
+                });
+            }
+
+            function initPartnerSectionAnimation() {
+                const section = document.querySelector('[data-gsap="partner-section"]');
+                if (!section) return;
+
+                const title = section.querySelector('[data-gsap="partner-title"]');
+                const para = section.querySelector('[data-gsap="partner-para"]');
+
+                const splitTitle = new SplitText(title, { type: "words, chars" });
+
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 80%",
+                        toggleActions: "play none none reverse"
+                    }
+                });
+
+                tl.from(splitTitle.chars, {
+                    opacity: 0,
+                    y: 80,
+                    stagger: 0.04,
+                    duration: 1,
+                    ease: "power3.out"
+                })
+                    .from(para, {
+                        opacity: 0,
+                        y: 80,
+                        duration: 0.8
+                    }, "-=0.6");
+            }
+            function initWhySectionAnimation() {
+                const section = document.querySelector('[data-gsap="why-section"]');
+                if (!section) return;
+
+                const title = section.querySelector('[data-gsap="why-title"]');
+                const para = section.querySelector('[data-gsap="why-para"]');
+                const items = section.querySelectorAll('[data-gsap="why-item"]');
+
+                const splitTitle = new SplitText(title, { type: "chars" });
+
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 80%",
+                        toggleActions: "play none none reverse"
+                    }
+                });
+
+                tl.from(splitTitle.chars, {
+                    opacity: 0,
+                    y: 80,
+                    stagger: 0.02,
+                    duration: 1,
+                    ease: "power2.out"
+                })
+                    .from(para, {
+                        opacity: 0,
+                        y: 80,
+                        duration: 0.8
+                    }, "-=0.2")
+                    .from(items, {
+                        opacity: 0,
+                        y: 80,
+                        stagger: 0.08,
+                        duration: 1,
+                        ease: "back.out(1.2)" // Gives a subtle bounce
+                    }, "-=0.4");
+            }
+            function initCtaSectionAnimation() {
+                const section = document.querySelector('[data-gsap="cta-section"]');
+                if (!section) return;
+
+                const logo = section.querySelector('[data-gsap="cta-logo"]');
+                const title = section.querySelector('[data-gsap="cta-title"]');
+                const para = section.querySelector('[data-gsap="cta-para"]');
+                const formCard = section.querySelector('[data-gsap="cta-form-card"]');
+                const formFields = section.querySelectorAll('[data-gsap="form-field"]');
+
+                const splitTitle = new SplitText(title, { type: "chars, words" });
+
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 70%",
+                        toggleActions: "play none none reverse"
+                    }
+                });
+
+                // Left side reveal
+                tl.from(logo, {
+                    opacity: 0,
+                    x: -30,
+                    duration: 0.8
+                })
+                    .from(splitTitle.chars, {
+                        opacity: 0,
+                        y: 80,
+                        stagger: 0.02,
+                        duration: 1,
+                        ease: "power2.out"
+                    }, "-=0.4")
+                    .from(para, {
+                        opacity: 0,
+                        y: 80,
+                        duration: 0.8
+                    }, "-=0.6")
+
+                    // Form Card "Pop" reveal
+                    .from(formCard, {
+                        opacity: 0,
+                        scale: 0.9,
+                        y: 80,
+                        duration: 1,
+                        ease: "back.out(1.4)"
+                    }, "-=0.8")
+
+                    // Individual fields slide up in sequence
+                    .from(formFields, {
+                        opacity: 0,
+                        y: 30,
+                        stagger: 0.18,
+                        duration: 0.8,
+                        ease: "power2.out"
+                    }, "-=0.5");
+            }
+            function initProjectsAnimation() {
+    const section = document.querySelector('[data-gsap="projects-section"]');
+    if (!section) return;
+
+    const title = section.querySelector('[data-gsap="projects-title"]');
+    const para = section.querySelector('[data-gsap="projects-para"]');
+    const items = section.querySelectorAll('[data-gsap="project-item"]');
+    const cta = section.querySelector('[data-gsap="projects-cta"]');
+
+    const splitTitle = new SplitText(title, { type: "chars" });
+
+    const tl = gsap.timeline({
+        scrollTrigger: {
+            trigger: section,
+            start: "top 80%",
+            toggleActions: "play none none none"
+        }
+    });
+
+    tl.from(splitTitle.chars, {
+        opacity: 0,
+        y: 40,
+        stagger: 0.02,
+        duration: 0.8,
+        ease: "power2.out"
+    })
+    .from(para, {
+        opacity: 0,
+        y: 20,
+        duration: 0.6
+    }, "-=0.4")
+    // Main project cards reveal
+    .from(items, {
+        opacity: 0,
+        y: 60,
+        stagger: 0.2,
+        duration: 1.2,
+        ease: "expo.out"
+    }, "-=0.4")
+    // The white info boxes "lift" up slightly after the image appears
+    .from(section.querySelectorAll('[data-gsap="project-info"]'), {
+        y: 20,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.2,
+        ease: "power2.out"
+    }, "-=1.0") 
+    .from(cta, {
+        opacity: 0,
+        scale: 0.9,
+        duration: 0.6
+    }, "-=0.2");
+}
+            function initBlogSectionAnimation() {
+                const section = document.querySelector('[data-gsap="blog-section"]');
+                if (!section) return;
+
+                const title = section.querySelector('[data-gsap="blog-title"]');
+                const para = section.querySelector('[data-gsap="blog-para"]');
+                const cards = section.querySelectorAll('[data-gsap="blog-card"]');
+                const cta = section.querySelector('[data-gsap="blog-cta"]');
+
+                // Split text for high-end feel
+                const splitTitle = new SplitText(title, { type: "chars" });
+
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 80%",
+                        toggleActions: "play none none reverse"
+                    }
+                });
+
+                tl.from(splitTitle.chars, {
+                    opacity: 0,
+                    y: 80,
+                    stagger: 0.02,
+                    duration: 1,
+                    ease: "power2.out"
+                })
+                    .from(para, {
+                        opacity: 0,
+                        y: 80,
+                        duration: 0.8
+                    }, "-=0.4")
+                    // Stagger the cards so they pop in one by one
+                    .from(cards, {
+                        opacity: 0,
+                        y: 80,
+                        stagger: 0.18,
+                        duration: 1,
+                        ease: "power3.out"
+                    }, "-=0.4")
+                    // The CTA button appears with a slight bounce
+                    .from(cta, {
+                        opacity: 0,
+                        scale: 0.8,
+                        duration: 0.8,
+                        ease: "back.out(1.7)"
+                    }, "-=0.5");
+            }
+            
+            // Initialize
+            initCollectionAnimation()
+            initAboutSectionAnimation();
+            initWorkSectionAnimation()
+            initMetricsAnimation()
+            initPartnerSectionAnimation()
+            initWhySectionAnimation()
+            initProjectsAnimation()
+            initCtaSectionAnimation()
+            
+            initBlogSectionAnimation()
         });
 
-        const collectinSwiper = new Swiper('.collection-swiper', {
-            loop: true,
-            centeredSlides: true,
-
-            speed: 4000, // higher = smoother & slower continuous movement
-
-
-
-            freeMode: true,
-            freeModeMomentum: false,
-
-            slidesPerView: 1.2,
-            spaceBetween: 24,
-
-            breakpoints: {
-                768: {
-                    slidesPerView: 2.5,
-                },
-                1024: {
-                    slidesPerView: 3.5,
-                },
-                1280: {
-                    slidesPerView: 4,
-                    spaceBetween: 30,
-                },
-            },
-            autoplay: {
-                delay: 0,
-                disableOnInteraction: false,
-            },
-            grabCursor: true,
-        });
 
         const partnerSwiper = new Swiper('.partner-swiper', {
             loop: true,
-            slidesPerView: 5,
-            spaceBetween: 30,
+            slidesPerView: 1.5,
+            spaceBetween: 18,
+
 
             speed: 4000, // BIG number = slow continuous motion
 
@@ -1495,7 +1917,24 @@
                 delay: 0,
                 //reverseDirection: true,
             },
-
+            breakpoints: {
+                480: {
+                    slidesPerView: 1,
+                    spaceBetween: 12,
+                },
+                768: {
+                    slidesPerView: 3,
+                    spaceBetween: 30,
+                },
+                1024: {
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                },
+                1280: {
+                    slidesPerView: 5,
+                    spaceBetween: 30,
+                },
+            },
             freeMode: true,             // KEY: removes snapping
             freeModeMomentum: false,
             allowTouchMove: true,      // optional (true if you want drag)
