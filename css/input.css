@@ -46,7 +46,9 @@
 .overflow-hidden {
     overflow: hidden !important;
 }
-
+.maximum-width {
+    max-width: 1440px;
+}
 /* Initial state for non-split elements */
 .anim-desc,
 .anim-btn {

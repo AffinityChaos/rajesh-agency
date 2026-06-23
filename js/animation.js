@@ -1,0 +1,594 @@
+if (history.scrollRestoration) {
+    history.scrollRestoration = 'manual';
+}
+
+window.scrollTo(0, 0);
+gsap.registerPlugin(SplitText, ScrollTrigger);
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const swiper = new Swiper('.hero-swiper', {
+        loop: true,
+        speed: 1200,
+        autoplay: { delay: 5000 },
+        navigation: { nextEl: '.nav-next', prevEl: '.nav-prev' },
+        on: {
+            init: function () { animate(this); },
+            slideChangeTransitionStart: function () { animate(this); }
+        }
+    });
+    const collectinSwiper = new Swiper('.collection-swiper', {
+        loop: true,
+        centeredSlides: true,
+
+        speed: 4000, // higher = smoother & slower continuous movement
+
+
+
+        freeMode: true,
+        freeModeMomentum: false,
+
+        slidesPerView: 1.2,
+        spaceBetween: 24,
+
+        breakpoints: {
+            768: {
+                slidesPerView: 2.5,
+            },
+            1024: {
+                slidesPerView: 3.5,
+            },
+            1280: {
+                slidesPerView: 4,
+                spaceBetween: 30,
+            },
+        },
+        autoplay: {
+            delay: 0,
+            disableOnInteraction: false,
+        },
+        grabCursor: true,
+    });
+
+    function animate(instance) {
+        const slide = instance.slides[instance.activeIndex];
+        const tagEl = slide.querySelector('.anim-tag');
+        const titleEl = slide.querySelector('.anim-title');
+        const desc = slide.querySelector('.anim-desc');
+        const btn = slide.querySelector('.anim-btn');
+
+        const tagSplit = new SplitText(tagEl, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const titleSplit = new SplitText(titleEl, { type: "chars, lines", linesClass: "overflow-hidden" });
+
+        const tl = gsap.timeline();
+
+        gsap.set([desc, btn], { opacity: 0, y: 20 });
+
+        tl.from(tagSplit.chars, {
+            yPercent: 100,
+            duration: 0.8,
+            stagger: 0.03,
+            ease: "power4.out"
+        })
+            .from(titleSplit.chars, {
+                yPercent: 100,
+                duration: 1,
+                stagger: 0.02,
+                ease: "expo.out"
+            }, "-=0.5")
+            .to([desc, btn], {
+                opacity: 1,
+                y: 0,
+                duration: 0.8,
+                stagger: 0.1
+            }, "-=0.4");
+    }
+
+    function initCollectionAnimation() {
+
+        const section = document.querySelector('[data-gsap="collection-section"]');
+        if (!section) return;
+
+        const title = section.querySelector('[data-gsap="title"]');
+        const text = section.querySelector('[data-gsap="text"]');
+        const slides = section.querySelectorAll('.swiper-slide-active, .swiper-slide-next, .swiper-slide');
+
+        const splitTitle = new SplitText(title, { type: "words, chars" });
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 80%",
+            }
+        });
+
+        tl.from(splitTitle.chars, {
+            opacity: 0,
+            y: 80,
+            rotateX: -90,
+            stagger: 0.04,
+            duration: 0.8,
+            ease: "power2.out"
+        })
+            .from(text, {
+                opacity: 0,
+                duration: 0.6
+            }, "-=0.4");
+    }
+
+    function initAboutSectionAnimation() {
+        const section = document.querySelector('[data-gsap="about-section"]');
+        if (!section) return;
+
+        const title = section.querySelector('[data-gsap="about-title"]');
+        const para = section.querySelector('[data-gsap="about-para"]');
+        const imgBox = section.querySelector('[data-gsap="about-img-box"]');
+
+        // Split title into words/lines for a smooth reveal
+        const splitTitle = new SplitText(title, { type: "words, chars" });
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 70%", // Trigger when section is 70% from top
+                toggleActions: "play none none none"
+            }
+        });
+
+        tl.from(splitTitle.chars, {
+            opacity: 0,
+            x: -20,
+            stagger: 0.04,
+            duration: 0.8,
+            ease: "power2.out"
+        })
+            .from(para, {
+                opacity: 0,
+                y: 20,
+                duration: 0.8,
+                ease: "power2.out"
+            }, "-=1")
+            .from(imgBox, {
+                scaleX: 0,             // Start with 0 width (scaled)
+                transformOrigin: "right center", // Anchor the growth to the left side
+                opacity: 0,
+                duration: 0.8,         // Slightly longer looks better for expansion
+                ease: "expo.out",
+                clearProps: "transform" // Important: removes the scale after so hover effects still work
+            }, "-=0.8");
+    }
+    function initWorkSectionAnimation() {
+        const section = document.querySelector('[data-gsap="work-section"]');
+        if (!section) return;
+
+        const subText = section.querySelector('[data-gsap="work-sub"]');
+        const title = section.querySelector('[data-gsap="work-title"]');
+        const para = section.querySelector('[data-gsap="work-para"]');
+        const cards = section.querySelectorAll('[data-gsap="work-card"]');
+
+        const splitTitle = new SplitText(title, { type: "words, chars" });
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 75%",
+                toggleActions: "play none none none"
+            }
+        });
+
+        tl.from(subText, {
+            opacity: 0,
+            y: -20,
+            duration: 0.5
+        })
+            .from(splitTitle.chars, {
+                opacity: 0,
+                y: 80,
+                stagger: 0.04,
+                duration: 1,
+                ease: "power2.out"
+            }, "-=0.2")
+            .from(para, {
+                opacity: 0,
+                y: 80,
+                duration: 0.6
+            }, "-=0.8")
+            .from(cards, {
+                opacity: 0,
+                y: 40,
+                scale: 0.95,
+                stagger: 0.08,
+                duration: 0.8,
+                ease: "back.out(1.4)"
+            }, "-=0.4");
+    }
+    function initMetricsAnimation() {
+        const section = document.querySelector('[data-gsap="metrics-section"]');
+        if (!section) return;
+
+        const counters = section.querySelectorAll('[data-gsap="counter"]');
+        const labels = section.querySelectorAll('[data-gsap="metric-label"]');
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 85%",
+                toggleActions: "play none none none"
+            }
+        });
+
+        // 1. Fade in all labels together
+        tl.from(labels, {
+            opacity: 0,
+            y: 40,
+            duration: 0.6,
+            ease: "power2.out"
+        });
+
+        // 2. Animate all numbers starting AT THE SAME TIME
+        counters.forEach((counter, index) => {
+            const targetValue = parseInt(counter.innerText);
+
+            tl.from(counter, {
+                innerText: 0,
+                duration: 2,
+                ease: "power2.out",
+                snap: { innerText: 1 },
+                onUpdate: function () {
+                    counter.innerHTML = Math.ceil(this.targets()[0].innerText);
+                }
+            }, index === 0 ? "-=0.2" : "<");
+            // "<" tells GSAP to start this tween at the same time as the previous one
+        });
+    }
+
+    function initPartnerSectionAnimation() {
+        const section = document.querySelector('[data-gsap="partner-section"]');
+        if (!section) return;
+
+        const title = section.querySelector('[data-gsap="partner-title"]');
+        const para = section.querySelector('[data-gsap="partner-para"]');
+
+        const splitTitle = new SplitText(title, { type: "words, chars" });
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 80%",
+                toggleActions: "play none none none"
+            }
+        });
+
+        tl.from(splitTitle.chars, {
+            opacity: 0,
+            y: 80,
+            stagger: 0.04,
+            duration: 1,
+            ease: "power3.out"
+        })
+            .from(para, {
+                opacity: 0,
+                y: 80,
+                duration: 0.8
+            }, "-=0.6");
+    }
+    function initWhySectionAnimation() {
+        const section = document.querySelector('[data-gsap="why-section"]');
+        if (!section) return;
+
+        const title = section.querySelector('[data-gsap="why-title"]');
+        const para = section.querySelector('[data-gsap="why-para"]');
+        const items = section.querySelectorAll('[data-gsap="why-item"]');
+
+        const splitTitle = new SplitText(title, { type: "chars" });
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 80%",
+                toggleActions: "play none none none"
+            }
+        });
+
+        tl.from(splitTitle.chars, {
+            opacity: 0,
+            y: 80,
+            stagger: 0.04,
+            duration: 1,
+            ease: "power2.out"
+        })
+            .from(para, {
+                opacity: 0,
+                y: 80,
+                duration: 0.8
+            }, "-=1")
+            .from(items, {
+                opacity: 0,
+                y: 80,
+                stagger: 0.08,
+                duration: 1,
+                ease: "back.out(1.2)" // Gives a subtle bounce
+            }, "-=0.6");
+    }
+    function initCtaSectionAnimation() {
+        const section = document.querySelector('[data-gsap="cta-section"]');
+        if (!section) return;
+
+        const logo = section.querySelector('[data-gsap="cta-logo"]');
+        const title = section.querySelector('[data-gsap="cta-title"]');
+        const para = section.querySelector('[data-gsap="cta-para"]');
+        const formCard = section.querySelector('[data-gsap="cta-form-card"]');
+        const formFields = section.querySelectorAll('[data-gsap="form-field"]');
+
+        const splitTitle = new SplitText(title, { type: "chars, words" });
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 70%",
+                toggleActions: "play none none none"
+            }
+        });
+
+        // Left side reveal
+        tl.from(logo, {
+            opacity: 0,
+            x: -30,
+            duration: 0.8
+        })
+            .from(splitTitle.chars, {
+                opacity: 0,
+                y: 80,
+                stagger: 0.04,
+                duration: 1,
+                ease: "power2.out"
+            }, "-=0.4")
+            .from(para, {
+                opacity: 0,
+                y: 80,
+                duration: 0.8
+            }, "-=0.6")
+
+            // Form Card "Pop" reveal
+            .from(formCard, {
+                opacity: 0,
+                scale: 0.9,
+                y: 80,
+                duration: 1,
+                ease: "back.out(1.4)"
+            }, "-=0.8")
+
+            // Individual fields slide up in sequence
+            .from(formFields, {
+                opacity: 0,
+                y: 30,
+                stagger: 0.08,
+                duration: 0.8,
+                ease: "power2.out"
+            }, "-=0.5");
+    }
+    function initProjectsAnimation() {
+        const section = document.querySelector('[data-gsap="projects-section"]');
+        if (!section) return;
+
+        const title = section.querySelector('[data-gsap="projects-title"]');
+        const para = section.querySelector('[data-gsap="projects-para"]');
+        const items = section.querySelectorAll('[data-gsap="project-item"]');
+        const cta = section.querySelector('[data-gsap="projects-cta"]');
+
+        const splitTitle = new SplitText(title, { type: "chars" });
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 80%",
+                toggleActions: "play none none none"
+            }
+        });
+
+        tl.from(splitTitle.chars, {
+            opacity: 0,
+            y: 40,
+            stagger: 0.04,
+            duration: 0.8,
+            ease: "power2.out"
+        })
+            .from(para, {
+                opacity: 0,
+                y: 20,
+                duration: 0.6
+            }, "-=0.4")
+            .from(items, {
+                opacity: 0,
+                y: 60,
+                stagger: 0.2,
+                duration: 1.2,
+                ease: "expo.out"
+            }, "-=0.4")
+            .from(section.querySelectorAll('[data-gsap="project-info"]'), {
+                y: 20,
+                opacity: 0,
+                duration: 0.8,
+                stagger: 0.2,
+                ease: "power2.out"
+            }, "-=1.0")
+            .from(cta, {
+                opacity: 0,
+                scale: 0.9,
+                duration: 0.6
+            }, "-=0.2");
+    }
+    function initBlogSectionAnimation() {
+        const section = document.querySelector('[data-gsap="blog-section"]');
+        if (!section) return;
+
+        const title = section.querySelector('[data-gsap="blog-title"]');
+        const para = section.querySelector('[data-gsap="blog-para"]');
+        const cards = section.querySelectorAll('[data-gsap="blog-card"]');
+        const cta = section.querySelector('[data-gsap="blog-cta"]');
+
+        // Split text for high-end feel
+        const splitTitle = new SplitText(title, { type: "chars" });
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 80%",
+                toggleActions: "play none none none"
+            }
+        });
+
+        tl.from(splitTitle.chars, {
+            opacity: 0,
+            y: 80,
+            stagger: 0.04,
+            duration: 1,
+            ease: "power2.out"
+        })
+            .from(para, {
+                opacity: 0,
+                y: 80,
+                duration: 0.8
+            }, "-=1")
+            // Stagger the cards so they pop in one by one
+            .from(cards, {
+                opacity: 0,
+                y: 80,
+                stagger: 0.08,
+                duration: 1,
+                ease: "power3.out"
+            }, "-=0.4")
+            // The CTA button appears with a slight bounce
+            .from(cta, {
+                opacity: 0,
+                scale: 0.8,
+                duration: 0.8,
+                ease: "back.out(1.7)"
+            }, "-=0.6");
+    }
+
+    // Initialize
+    initCollectionAnimation()
+    initAboutSectionAnimation();
+    initWorkSectionAnimation()
+    initMetricsAnimation()
+    initPartnerSectionAnimation()
+    initWhySectionAnimation()
+    initProjectsAnimation()
+    initCtaSectionAnimation()
+
+    initBlogSectionAnimation()
+});
+
+
+const partnerSwiper = new Swiper('.partner-swiper', {
+    loop: true,
+    slidesPerView: 1.5,
+    spaceBetween: 18,
+
+
+    speed: 4000, // BIG number = slow continuous motion
+
+    autoplay: {
+        delay: 0,
+        //reverseDirection: true,
+    },
+    breakpoints: {
+        480: {
+            slidesPerView: 1,
+            spaceBetween: 12,
+        },
+        768: {
+            slidesPerView: 3,
+            spaceBetween: 30,
+        },
+        1024: {
+            slidesPerView: 4,
+            spaceBetween: 30,
+        },
+        1280: {
+            slidesPerView: 5,
+            spaceBetween: 30,
+        },
+    },
+    freeMode: true,             // KEY: removes snapping
+    freeModeMomentum: false,
+    grabCursor:true     // optional (true if you want drag)
+});
+
+const testimonialSwiper = new Swiper(".testimonial-swiper", {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 30,
+    speed: 1000,
+    autoplay: {
+        delay: 2000,
+        disableOnInteraction: false,
+    },
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    },
+    breakpoints: {
+        768: {
+            slidesPerView: 2,
+        },
+        1024: {
+            slidesPerView: 2.5,
+        },
+        1280: {
+            slidesPerView: 3,
+        },
+    },
+});
+
+
+const cards = document.querySelectorAll('.accordion-card');
+let activeIndex = 0;
+let autoRotateTimer;
+const ROTATION_DELAY = 4500;
+
+function updateActiveCard(index) {
+    // Only trigger active state logic on screens larger than mobile
+    if (window.innerWidth >= 768) {
+        cards.forEach((card, i) => {
+            if (i === index) card.classList.add('active');
+            else card.classList.remove('active');
+        });
+        activeIndex = index;
+    }
+}
+
+function startRotation() {
+    if (window.innerWidth < 768) return;
+    stopRotation();
+    autoRotateTimer = setInterval(() => {
+        activeIndex = (activeIndex + 1) % cards.length;
+        updateActiveCard(activeIndex);
+    }, ROTATION_DELAY);
+}
+
+function stopRotation() {
+    clearInterval(autoRotateTimer);
+}
+
+cards.forEach((card, index) => {
+    card.addEventListener('mouseenter', () => {
+        stopRotation();
+        updateActiveCard(index);
+    });
+    card.addEventListener('mouseleave', () => startRotation());
+});
+
+window.addEventListener('resize', () => {
+    if (window.innerWidth < 768) {
+        stopRotation();
+        cards.forEach(c => c.classList.remove('active'));
+    } else {
+        startRotation();
+    }
+});
+
+// Initialize desktop behavior
+updateActiveCard(0);
+startRotation();
