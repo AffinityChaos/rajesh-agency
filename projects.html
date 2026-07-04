@@ -21,6 +21,61 @@
 </head>
 
 <body>
+    <div id="pop-up" class="fixed right-0 top-[50%] -translate-y-1/2 bg-green z-50 text-white px-6 py-2.5 rounded-r-lg cursor-pointer hover:bg-green transition-all duration-300 ease-linear sidebar-quote">
+        Get a Quote
+    </div>
+    <div class="fixed bottom-8 right-5 z-100 transition-all duration-200 opacity-100" id="fixed-icon">
+    <div class="flex flex-col gap-y-4">
+        <a href="https://wa.link/1vstl4"
+            class="w-14 h-14  text-3xl  flex justify-center items-center rounded-full bg-green-600  text-white hover:bg-[hsl(126,55%,40%)] transition-all duration-200 ease-in"
+            target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="tel:9839029777"
+            class="w-14 h-14 text-2xl 3xl:text-4xl flex justify-center items-center rounded-full bg-blue-600 text-white hover:bg-blue-500 transition-all duration-200 ease-in"><i
+                class="fa-solid fa-phone"></i></a>
+    
+    </div>
+    </div>
+    <div class="form-container fixed z-50 inset-0 flex items-center justify-center bg-black/40 hidden">
+    
+        <div class="py-12 px-10 rounded-xl bg-white mx-auto w-[98%] lg:w-[32%]">
+            <div class="flex items-center justify-between">
+                <h3 class="text-center text-3xl">Get Quote</h3>
+                <button type="button" id="closeBtn"
+                    class="hover:text-primary text-secondary text-4xl  font-light hover:rotate-90 transition-all duration-500"
+                    aria-label="Close">×</button>
+            </div>
+            <form action="" class="mt-6 space-y-4 w-full" id="contactForm">
+                <div>
+                    <input type="text" placeholder="Enter Name"
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                </div>
+                <div>
+                    <input type="tel" placeholder="Enter Phone"
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                </div>
+                <div>
+                    <input type="email" placeholder="Enter Email"
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                </div>
+                <div>
+                    <input type="text" placeholder="Enter Address"
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                </div>
+                <div>
+                    <textarea name="requirement" id=""
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none min-h-24"
+                        placeholder="requirement"></textarea>
+                </div>
+                <div class="items-center flex justify-center">
+                    <button
+                        class="w-full items-center justify-center  px-10 py-4 text-sm uppercase tracking-widest bg-red hover:bg-black text-white hover:text-white transition-all duration-300">
+                        Submit
+                    </button>
+                </div>
+    
+            </form>
+        </div>
+    </div>
     <div class="hidden lg:block top-header py-2 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#000]">
         <div class="maximum-width mx-auto">
             <div class="flex justify-between items-center">
@@ -65,8 +120,8 @@
                 <div class="hidden md:flex">
                     <nav class="flex gap-12 relative">
 
-                        <a href="#" class="text-lg">Home</a>
-                        <a href="#" class="text-lg">About Us</a>
+                        <a href="index.html" class="text-lg">Home</a>
+                        <a href="about-us.html" class="text-lg">About Us</a>
 
                         <!-- Dropdown -->
                         <div class="relative group">
@@ -85,10 +140,11 @@
 
                                 <ul class="grid grid-cols-1 px-0.5">
                                     <li class="border-b border-gray-300/30">
-                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">UPVC Doors & Windows</a>
+                                        <a href="upvc-doors-windows.html" class="block px-6 py-3 hover:bg-gray-100">UPVC Doors & Windows</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
-                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Modular Kitchen</a>
+                                        <a href="modular-kitchen.html" class="block px-6 py-3 hover:bg-gray-100">Modular
+                                            Kitchen</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
                                         <a href="#" class="block px-6 py-3 hover:bg-gray-100">Wardrobe Collection</a>
@@ -106,7 +162,7 @@
                                         <a href="#" class="block px-6 py-3 hover:bg-gray-100">Premium Laminates</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
-                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Architectural Hardware</a>
+                                        <a href="architectural-hardware.html" class="block px-6 py-3 hover:bg-gray-100">Architectural Hardware</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
                                         <a href="#" class="block px-6 py-3 hover:bg-gray-100">Kitchen Appliances</a>
@@ -116,9 +172,9 @@
                             </div>
                         </div>
 
-                        <a href="#" class="text-lg">Projects</a>
+                        <a href="projects.html" class="text-lg">Projects</a>
                         <a href="#" class="text-lg">Blogs</a>
-                        <a href="#" class="text-lg">Contact Us</a>
+                        <a href="contact-us.html" class="text-lg">Contact Us</a>
 
                     </nav>
 
@@ -142,7 +198,7 @@
                         <div class="flex flex-col p-4 space-y-4">
 
                             <a href="index.html" class="text-base  uppercase">Home</a>
-                            <a href="#!" class="text-base uppercase">About Us</a>
+                            <a href="about-us.html" class="text-base uppercase">About Us</a>
 
                             <!-- Mobile Submenu Accordion -->
                             <div x-data="{ openSub: false }">
@@ -155,24 +211,26 @@
                                     </svg>
                                 </button>
                                 <div x-show="openSub" x-transition class="pl-4 mt-2 space-y-2" style="display: none;">
-                                    <a href="#!" class="block text-base py-1 uppercase">UPVC Doors & Windows</a>
-                                    <a href="#!" class="block text-base py-1 uppercase">Modular Kitchen</a>
+                                    <a href="upvc-doors-windows.html" class="block text-base py-1 uppercase">UPVC Doors & Windows</a>
+                                    <a href="modular-kitchen.html" class="block text-base py-1 uppercase">Modular
+                                        Kitchen</a>
                                     <a href="#!" class="block text-base py-1 uppercase">Wardrobe Collections</a>
                                     <a href="#!" class="block text-base py-1 uppercase">3D Walls</a>
                                     <a href="#!" class="block text-base py-1 uppercase">Solid Surfaces</a>
                                     <a href="#!" class="block text-base py-1 uppercase">Flooring Solutions</a>
                                     <a href="#!" class="block text-base py-1 uppercase">Premium Laminates</a>
-                                    <a href="#!" class="block text-base py-1 uppercase">Architectural Hardware</a>
+                                    <a href="architectural-hardware.html" class="block text-base py-1 uppercase">Architectural Hardware</a>
                                     <a href="#!" class="block text-base py-1 uppercase">Kitchen Appliances</a>
                                 </div>
                             </div>
 
-                            <a href="#!" class="text-base uppercase">Projects</a>
+                            <a href="projects.html" class="text-base uppercase">Projects</a>
                             <a href="#!" class="text-base uppercase">Blogs</a>
-                            <a href="#!" class="text-base uppercase">Contact Us</a>
+                            <a href="contact-us.html" class="text-base uppercase">Contact Us</a>
                             <div class="space-y-1 md:space-y-1">
                                 <p class="block text-base  transition-colors none-italic  md:text-left py-1.5 md:py-0">
-                                    <i class="fa-solid fa-location-dot"></i> 1st Floor, Virat MS, Manduwadih, Varanasi, Uttar Pradesh 221103
+                                    <i class="fa-solid fa-location-dot"></i> 1st Floor, Virat MS, Manduwadih, Varanasi,
+                                    Uttar Pradesh 221103
                                 </p>
                                 <p class="block text-base ">
                                     <a href="mailto:admin@rajesh.agency"
@@ -180,7 +238,8 @@
                                             class="fa-regular fa-envelope"></i> : admin@rajesh.agency</a>
                                 </p>
                                 <p class="block text-base"><i class="fa-solid fa-phone"></i> : <a href="tel:9839029777"
-                                        class="text-base  transition-colors  md:text-left py-1.5 md:py-0">+91 98390-29777</a>
+                                        class="text-base  transition-colors  md:text-left py-1.5 md:py-0">+91
+                                        98390-29777</a>
                                 </p>
                             </div>
                             <div class="flex space-x-2 items-center w-full text-gray-800 pb-8">
@@ -217,7 +276,7 @@
                                 <span class="anim-tag inline-flex">Our Projects</span>
                             </div>
                             <h1
-                                class="anim-title text-2xl md:text-4xl xl:text-7xl font-bold text-white uppercase leading-none mb-8">
+                                class="anim-title text-2xl md:text-4xl xl:text-7xl font-medium text-white uppercase leading-none mb-8">
                                 Spaces We Shape
                             </h1>
                         </div>
@@ -338,12 +397,12 @@
 
         
     </main>
-    <footer class="w-full pt-10 lg:pt-12 xl:pt-20 3xl:pt-24 px-2 md:px-3 lg:px-12 xl:px-16 bg-blue/12">
+    <footer class="w-full pt-10 lg:pt-12 xl:pt-20 3xl:pt-24 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#f3f1ec]">
         <div class="maximum-width mx-auto">
             <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-12 
                 gap-8 xl:gap-x-24 mb-20">
                 <div class="space-y-4 col-span-10 xl:col-span-4">
-                    <img src="./assets/logo/logo.png" alt="Rajesh Agency" class="h-24">
+                    <a href="index.html"><img src="./assets/logo/logo.png" alt="Rajesh Agency" class="h-24"></a>
 
                     <p class="text-sm font-light opacity-70 leading-relaxed max-w-sm text-black">
                         A design studio focused on clarity, coordination,
@@ -356,11 +415,11 @@
                         Quick Links
                     </h4>
                     <ul class="space-y-4 text-sm font-light">
-                        <li><a href="#" class="hover:opacity-60 transition">Home</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">About Us</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">Projects</a></li>
+                        <li><a href="index.html" class="hover:opacity-60 transition">Home</a></li>
+                        <li><a href="about-us.html" class="hover:opacity-60 transition">About Us</a></li>
+                        <li><a href="projects.html" class="hover:opacity-60 transition">Projects</a></li>
                         <li><a href="#" class="hover:opacity-60 transition">Blogs</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">Contact</a></li>
+                        <li><a href="contact-us.html" class="hover:opacity-60 transition">Contact</a></li>
                     </ul>
                 </div>
                 <div class="space-y-4 col-span-10 md:col-span-4 lg:col-span-4 xl:col-span-3">
@@ -368,14 +427,14 @@
                         Our Collections
                     </h4>
                     <ul class="space-y-4 text-sm font-light">
-                        <li><a href="#" class="hover:opacity-60 transition">Modular Kitchen</a></li>
+                        <li><a href="modular-kitchen.html" class="hover:opacity-60 transition">Modular Kitchen</a></li>
                         <li><a href="#" class="hover:opacity-60 transition">Wardrobe Collections</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">uPVC Doors & Windows</a></li>
+                        <li><a href="upvc-doors-windows.html" class="hover:opacity-60 transition">uPVC Doors & Windows</a></li>
                         <li><a href="#" class="hover:opacity-60 transition">Premium Laminates</a></li>
                         <li><a href="#" class="hover:opacity-60 transition">3D Walls</a></li>
                         <li><a href="#" class="hover:opacity-60 transition">Flooring Solutions</a></li>
                         <li><a href="#" class="hover:opacity-60 transition">Solid Surfaces</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">Architectural Hardware</a></li>
+                        <li><a href="architectural-hardware.html" class="hover:opacity-60 transition">Architectural Hardware</a></li>
                     </ul>
                 </div>
                 <div class="space-y-4 col-span-10 md:col-span-4 lg:col-span-4 xl:col-span-3">
@@ -423,6 +482,7 @@
     <script src="./js/ScrollTrigger.min.js"></script>
 
     <script src="./js/animation.js"></script>
+    <script src="./js/main.js"></script>
 
 
 </body>
