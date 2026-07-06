@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajesh Agency | 3D Wall Panels</title>
+    <link rel="icon" type="image/png" href="./assets/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="./assets/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+    <link rel="manifest" href="./assets/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/faq.css">
+</head>
+
+<body>
+    <div id="pop-up" class="fixed right-0 top-[50%] -translate-y-1/2 bg-green z-50 text-white px-6 py-2.5 rounded-r-lg cursor-pointer hover:bg-green transition-all duration-300 ease-linear sidebar-quote">
+        Get a Quote
+    </div>
+    <div class="fixed bottom-8 right-5 z-100 transition-all duration-200 opacity-100" id="fixed-icon">
+    <div class="flex flex-col gap-y-4">
+        <a href="https://wa.link/1vstl4"
+            class="w-14 h-14  text-3xl  flex justify-center items-center rounded-full bg-green-600  text-white hover:bg-[hsl(126,55%,40%)] transition-all duration-200 ease-in"
+            target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="tel:9839029777"
+            class="w-14 h-14 text-2xl 3xl:text-4xl flex justify-center items-center rounded-full bg-blue-600 text-white hover:bg-blue-500 transition-all duration-200 ease-in"><i
+                class="fa-solid fa-phone"></i></a>
+    
+    </div>
+    </div>
+    <div class="form-container fixed z-50 inset-0 flex items-center justify-center bg-black/40 hidden">
+    
+        <div class="py-12 px-10 rounded-xl bg-white mx-auto w-[98%] lg:w-[32%]">
+            <div class="flex items-center justify-between">
+                <h3 class="text-center text-3xl">Get Quote</h3>
+                <button type="button" id="closeBtn"
+                    class="hover:text-primary text-secondary text-4xl  font-light hover:rotate-90 transition-all duration-500"
+                    aria-label="Close">×</button>
+            </div>
+            <form action="" class="mt-6 space-y-4 w-full" id="contactForm">
+                <div>
+                    <input type="text" placeholder="Enter Name"
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                </div>
+                <div>
+                    <input type="tel" placeholder="Enter Phone"
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                </div>
+                <div>
+                    <input type="email" placeholder="Enter Email"
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                </div>
+                <div>
+                    <input type="text" placeholder="Enter Address"
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                </div>
+                <div>
+                    <textarea name="requirement" id=""
+                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none min-h-24"
+                        placeholder="requirement"></textarea>
+                </div>
+                <div class="items-center flex justify-center">
+                    <button
+                        class="w-full items-center justify-center  px-10 py-4 text-sm uppercase tracking-widest bg-red hover:bg-black text-white hover:text-white transition-all duration-300">
+                        Submit
+                    </button>
+                </div>
+    
+            </form>
+        </div>
+    </div>
+    <div class="hidden lg:block top-header py-2 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#000]">
+        <div class="maximum-width mx-auto">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <a href="mailto:admin@rajesh.agency"
+                        class="flex gap-0.5 justify-center text-white text-xs items-center">
+                        <i class="fa-solid fa-envelope align-middle"></i><span
+                            class="align-middle">admin@rajesh.agency</span>
+                    </a>
+                    <div class="h-lh w-px bg-gray-100 mx-3">
+
+                    </div>
+                    <a href="tel:9839029777" class="flex gap-0.5 justify-center text-white text-xs items-center">
+                        <i class="fa-solid fa-phone align-middle"></i><span class="align-middle">+91
+                            98390-29777</span>
+                    </a>
+                </div>
+                <div class="social-media flex">
+                    <a href="https://www.facebook.com/rajeshagency.interior" target="_blank"
+                        class="text-sm w-8 h-8 rounded-full text-blue-700 bg-white border border-gray-300/30 flex justify-center items-center mr-2">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/rajeshagency/" target="_blank"
+                        class="text-sm w-8 h-8 rounded-full border border-gray-300/30 bg-white text-pink-700 flex justify-center items-center mr-2">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/rajesh-agency/" target="_blank"
+                        class="text-sm w-8 h-8 rounded-full border border-gray-300/30 bg-white text-blue-800 flex justify-center items-center">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <header class="sticky top-0 px-2 md:px-3 lg:px-12 xl:px-16 py-4 border-b border-gray-400/20 z-40 bg-white">
+        <div class="maximum-width">
+            <div class="flex justify-between items-center">
+
+                <div class="log">
+                    <a href="index.html"><img src="./assets/logo/logo.jpeg" alt="" class="h-16"></a>
+                </div>
+                <div class="hidden md:flex">
+                    <nav class="flex gap-12 relative">
+
+                        <a href="index.html" class="text-lg">Home</a>
+                        <a href="about-us.html" class="text-lg">About Us</a>
+
+                        <!-- Dropdown -->
+                        <div class="relative group">
+                            <span class="text-lg cursor-pointer inline-flex items-center gap-1">
+                                Our Collections
+                                <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </span>
+
+                            <!-- Dropdown Menu -->
+                            <div
+                                class="absolute left-0 top-full mt-6 w-64 bg-white shadow-xl border border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-out z-50">
+
+                                <ul class="grid grid-cols-1 px-0.5">
+                                    <li class="border-b border-gray-300/30">
+                                        <a href="upvc-doors-windows.html" class="block px-6 py-3 hover:bg-gray-100">UPVC Doors & Windows</a>
+                                    </li>
+                                    <li class="border-b border-gray-300/30">
+                                        <a href="modular-kitchen.html" class="block px-6 py-3 hover:bg-gray-100">Modular
+                                            Kitchen</a>
+                                    </li>
+                                    <li class="border-b border-gray-300/30">
+                                        <a href="wardrobe.html" class="block px-6 py-3 hover:bg-gray-100">Wardrobe Collection</a>
+                                    </li>
+                                    <li class="border-b border-gray-300/30">
+                                        <a href="3d-wall-panels.html" class="block px-6 py-3 hover:bg-gray-100">3D Walls</a>
+                                    </li>
+                                    <li class="border-b border-gray-300/30">
+                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Solid Surface</a>
+                                    </li>
+                                    <li class="border-b border-gray-300/30">
+                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Flooring Solutions</a>
+                                    </li>
+                                    <li class="border-b border-gray-300/30">
+                                        <a href="premium-laminates.html" class="block px-6 py-3 hover:bg-gray-100">Premium Laminates</a>
+                                    </li>
+                                    <li class="border-b border-gray-300/30">
+                                        <a href="architectural-hardware.html" class="block px-6 py-3 hover:bg-gray-100">Architectural Hardware</a>
+                                    </li>
+                                    <li class="border-b border-gray-300/30">
+                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Kitchen Appliances</a>
+                                    </li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+                        <a href="projects.html" class="text-lg">Projects</a>
+                        <a href="#" class="text-lg">Blogs</a>
+                        <a href="contact-us.html" class="text-lg">Contact Us</a>
+
+                    </nav>
+
+                </div>
+                <div class="lg:hidden" x-data="{ open: false }">
+                    <button @click="open = !open" class="focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path :class="{'hidden': open, 'inline-flex': !open }" class="inline-flex"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16">
+                            </path>
+                            <path :class="{'hidden': !open, 'inline-flex': open }" class="hidden" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+
+                    <!-- Mobile Dropdown -->
+                    <div x-show="open" x-transition
+                        class="absolute top-24 left-0 w-full bg-white border-t border-gray-200 shadow-md z-20"
+                        style="display: none;">
+                        <div class="flex flex-col p-4 space-y-4">
+
+                            <a href="index.html" class="text-base  uppercase">Home</a>
+                            <a href="about-us.html" class="text-base uppercase">About Us</a>
+
+                            <!-- Mobile Submenu Accordion -->
+                            <div x-data="{ openSub: false }">
+                                <button @click="openSub = !openSub"
+                                    class="flex justify-between items-center text-base w-full uppercase">
+                                    Our Collections
+                                    <svg :class="{'rotate-180': openSub}" class="w-4 h-4 transform transition-transform"
+                                        fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
+                                <div x-show="openSub" x-transition class="pl-4 mt-2 space-y-2" style="display: none;">
+                                    <a href="upvc-doors-windows.html" class="block text-base py-1 uppercase">UPVC Doors & Windows</a>
+                                    <a href="modular-kitchen.html" class="block text-base py-1 uppercase">Modular
+                                        Kitchen</a>
+                                    <a href="wardrobe.html" class="block text-base py-1 uppercase">Wardrobe Collections</a>
+                                    <a href="3d-wall-panels.html" class="block text-base py-1 uppercase">3D Walls</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Solid Surfaces</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Flooring Solutions</a>
+                                    <a href="premium-laminates.html" class="block text-base py-1 uppercase">Premium Laminates</a>
+                                    <a href="architectural-hardware.html" class="block text-base py-1 uppercase">Architectural Hardware</a>
+                                    <a href="#!" class="block text-base py-1 uppercase">Kitchen Appliances</a>
+                                </div>
+                            </div>
+
+                            <a href="projects.html" class="text-base uppercase">Projects</a>
+                            <a href="#!" class="text-base uppercase">Blogs</a>
+                            <a href="contact-us.html" class="text-base uppercase">Contact Us</a>
+                            <div class="space-y-1 md:space-y-1">
+                                <p class="block text-base  transition-colors none-italic  md:text-left py-1.5 md:py-0">
+                                    <i class="fa-solid fa-location-dot"></i> 1st Floor, Virat MS, Manduwadih, Varanasi,
+                                    Uttar Pradesh 221103
+                                </p>
+                                <p class="block text-base ">
+                                    <a href="mailto:admin@rajesh.agency"
+                                        class="block text-base  transition-colors  md:text-left py-1.5 md:py-0"><i
+                                            class="fa-regular fa-envelope"></i> : admin@rajesh.agency</a>
+                                </p>
+                                <p class="block text-base"><i class="fa-solid fa-phone"></i> : <a href="tel:9839029777"
+                                        class="text-base  transition-colors  md:text-left py-1.5 md:py-0">+91
+                                        98390-29777</a>
+                                </p>
+                            </div>
+                            <div class="flex space-x-2 items-center w-full text-gray-800 pb-8">
+                                <a href="https://www.facebook.com/decormastersllp/"
+                                    class="bg-white hover:text-blue-900 text-base transition w-10 h-10 shadow-xs p-1 border  rounded-full flex items-center justify-center"><i
+                                        class="fa-brands fa-facebook-f "></i></a>
+                                <a href="https://www.instagram.com/decormastersllp/"
+                                    class="bg-white hover:text-[#fd0d8a] text-base transition w-10 h-10 shadow-xs p-1 border  rounded-full flex items-center justify-center"><i
+                                        class="fa-brands fa-instagram"></i></a>
+                                <a href="https://www.linkedin.com/company/108377217/admin/dashboard/"
+                                    class="bg-white hover:text-blue-700 text-base transition w-10 h-10 shadow-xs p-1 border  rounded-full flex items-center justify-center"><i
+                                        class="fa-brands fa-linkedin"></i></a>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="w-full h-[84vh] overflow-hidden">
+            <div class="h-full">
+
+                <div class="relative overflow-hidden h-full">
+                    <img src="./assets/products/3D-wall-panels/banner_3d.webp"
+                        class="slide-bg absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40"></div>
+
+                    <div class="relative z-10 h-full flex items-center justify-center px-10 md:px-24">
+                        <div class="max-w-4xl text-center">
+                            <div class="tag-box">
+                                <span class="anim-tag inline-flex">Premium 3D Wall Panels</span>
+                            </div>
+                            <h1
+                                class="anim-title text-2xl md:text-4xl xl:text-7xl font-medium text-white uppercase leading-none mb-8">
+                                Transform Walls Into Statements
+                            </h1>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
+            <div class="maximum-width mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        
+                    <!-- Text -->
+                    <div class="">
+                        <span
+                        class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none">Why 3D Wall Panels</span>
+                        <h2
+                            class="text-3xl xl:text-4xl font-normal tracking-wide leading-12 mb-3 text-green uppercase">
+                            Modern. Textured. <br> Designed To Impress.
+                        </h2>
+        
+                        <p data-gsap="about-para" class="text-base font-light leading-relaxed">
+                            Premium 3D wall panels add depth, texture, and character to residential and commercial interiors. Available in a variety of finishes and materials, they transform plain walls into elegant design features.
+                        </p>
+                        <div class="mt-12 w-full"
+                            style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                            <a href="/contact-us.html"
+                                class="inline-flex items-center justify-center  px-10 py-4 text-sm uppercase tracking-widest bg-red hover:bg-black text-white hover:text-white transition-all duration-300">
+                                Get In Touch
+                            </a>
+                        </div>
+                    </div>
+        
+                    <!-- Image -->
+                    <div class="overflow-hidden ">
+                        <div class=" bg-white aspect-4/3">
+                            <img src="./assets/products/3D-wall-panels/3d-wall-panels_2.webp" alt="Design philosophy" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+        
+                </div>
+        
+            </div>
+        </section>
+        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 lg:px-0  border-t border-gray-300/30">
+            <div class="maximum-width mx-auto">
+                <div class="max-w-2xl text-center mx-auto">
+                    <span
+                        class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none">Wall Panel Collections</span>
+                    <h2 class="text-4xl font-normal tracking-wide uppercase mb-4 text-green">
+                        Our 3D Wall Panel Collections
+                    </h2>
+                    <p class="text-base font-light text-black">
+                        Discover premium 3D wall panel designs crafted to add depth, texture, and character to modern interiors. Explore elegant materials and finishes that transform ordinary walls into striking architectural features.
+                    </p>
+                </div>
+                <div class="grid lg:grid-cols-2 items-center mt-12">
+                    <div class="aspect-4/3 overflow-hidden">
+                        <img src="./assets/products/3D-wall-panels/3d-wall-panel_7.webp" alt="" class="w-full h-full object-cover"/>
+                    </div>
+                    <div class="flex flex-col lg:px-20 py-6 lg:py-0">
+                        <h2 class="text-3xl xl:text-4xl font-normal tracking-wide mb-3 text-green uppercase">
+                            Gypsum 3D wall panels
+                        </h2>
+                    
+                        <p class="text-base font-light leading-relaxed max-w-lg">
+                            The most typical are made of gypsum. They provide additional noise insulation, are safe, non-toxic, temperature resistant, and have a long service life. A few hours can be used to upgrade the space and offer new notes thanks to the staining ability. It is possible to create a surface with no grout during installation.
+
+                        </p>
+                    </div>
+                </div>
+                <div class="grid lg:grid-cols-2 items-center">
+                    <div class="block lg:hidden aspect-4/3 overflow-hidden">
+                        <img src="./assets/products/3D-wall-panels/3d-wall-panels_8.webp" alt="" class="w-full h-full object-cover"/>
+                    </div>
+                    <div class="flex flex-col lg:px-20 py-6 lg:py-0">
+                        <h2 class="text-3xl xl:text-4xl font-normal tracking-wide mb-4 text-green uppercase">
+                            Plastic 3D wall panels
+                        </h2>
+                    
+                        <p class="text-base font-light leading-relaxed max-w-lg">
+                            Their production is based on polymeric materials. The functions of plastic 3D models are similar to those of aluminium ornamental panels, and they are offered in a wide variety on the market for finishing materials. It offers products in a wide range of shapes as well as any hue.
+                        </p>
+                    </div>
+                    <div class="hidden lg:block aspect-4/3 overflow-hidden">
+                        <img src="./assets/products/3D-wall-panels/3d-wall-panels_8.webp" alt="" class="w-full h-full object-cover"/>
+                    </div>
+                </div>
+                <div class="grid lg:grid-cols-2 items-center">
+                    <div class="aspect-4/3 overflow-hidden">
+                        <img src="./assets/products/3D-wall-panels/glass-wall-panel_1.webp" alt="" class="w-full h-full object-cover"/>
+                    </div>
+                    <div class="flex flex-col lg:px-20 py-6 lg:py-0">
+                        <h2 class="text-3xl xl:text-4xl font-normal tracking-wide mb-3 text-green uppercase">
+                            Glass 3D wall panels
+                        </h2>
+                    
+                        <p class="text-base font-light leading-relaxed max-w-lg">
+                            This kind of décor debuted quite recently and hasn’t yet succeeded in becoming especially well-liked. Although glass 3D wall panels are incredibly attractive and of excellent quality, not everyone can afford them. Additionally, because of their heavy weight, they are not appropriate for all walls, particularly partition walls.
+                        </p>
+                    </div>
+                </div>
+                <div class="grid lg:grid-cols-2 items-center">
+                    <div class="block lg:hidden aspect-4/3 overflow-hidden">
+                        <img src="./assets/products/3D-wall-panels/aluminium-wall-panels_1.webp" alt="" class="w-full h-full object-cover"/>
+                    </div>
+                    <div class="flex flex-col lg:px-20 py-6 lg:py-0">
+                        <h2 class="text-3xl xl:text-4xl font-normal tracking-wide mb-4 text-green uppercase">
+                            Aluminum 3D wall panels
+                        </h2>
+                    
+                        <p class="text-base font-light leading-relaxed max-w-lg">
+                            Aluminum panels are mounted on a frame base made of a metal profile. Such models are often used in decorating the walls of museums and exhibition halls. In-home conditions, panels are good for decorating dining rooms, living rooms, and kitchens. Aluminum panels are suitable for wall decor of interiors, made in a minimalist or “high-tech” style.
+                        </p>
+                    </div>
+                    <div class="hidden lg:block aspect-4/3 overflow-hidden">
+                        <img src="./assets/products/3D-wall-panels/aluminium-wall-panels_1.webp" alt="" class="w-full h-full object-cover"/>
+                    </div>
+                </div>
+                <div class="grid lg:grid-cols-2 items-center">
+                    <div class="aspect-4/3 overflow-hidden">
+                        <img src="./assets/products/3D-wall-panels/3d-wall-panel_6.webp" alt="" class="w-full h-full object-cover"/>
+                    </div>
+                    <div class="flex flex-col lg:px-20 py-6 lg:py-0">
+                        <h2 class="text-3xl xl:text-4xl font-normal tracking-wide mb-3 text-green uppercase">
+                            MDF 3D wall panels
+                        </h2>
+                    
+                        <p class="text-base font-light leading-relaxed max-w-lg">
+                            MDF panels, like the preceding options, can have various textures and colours. They are constructed from high-quality materials that offer stability and a long service life. However, they are not advised for use in restrooms, saunas, or baths or other spaces with high humidity levels. Designers choose painted surfaces the most. One advantage of MDF panels is that they may be used to decorate partitions, furniture facades, and doors in addition to walls.
+                        </p>
+                    </div>
+                </div>
+                <div class="grid lg:grid-cols-2 items-center">
+                    <div class="block lg:hidden aspect-4/3 overflow-hidden">
+                        <img src="./assets/products/3D-wall-panels/3d-wall-panels_4.webp" alt="" class="w-full h-full object-cover"/>
+                    </div>
+                    <div class="flex flex-col lg:px-20 py-6 lg:py-0">
+                        <h2 class="text-3xl xl:text-4xl font-normal tracking-wide mb-4 text-green uppercase">
+                            Wood 3D wall panels
+                        </h2>
+                    
+                        <p class="text-base font-light leading-relaxed max-w-lg">
+                            The most expensive of the aforementioned varieties of 3D wall panels are those constructed of real wood. The sophistication of wooden panels’ elegant design and fashionable appearance depends on the calibre of the feedstock and the models’ manufacturing technology.
+                        </p>
+                    </div>
+                    <div class="hidden lg:block aspect-4/3 overflow-hidden">
+                        <img src="./assets/products/3D-wall-panels/3d-wall-panels_4.webp" alt="" class="w-full h-full object-cover"/>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="w-full pt-10 lg:pt-12 xl:pt-20 3xl:pt-24 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#f3f1ec]">
+        <div class="maximum-width mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-12 
+                gap-8 xl:gap-x-24 mb-20">
+                <div class="space-y-4 col-span-10 xl:col-span-4">
+                    <a href="index.html"><img src="./assets/logo/logo.png" alt="Rajesh Agency" class="h-24"></a>
+
+                    <p class="text-sm font-light opacity-70 leading-relaxed max-w-sm text-black">
+                        A design studio focused on clarity, coordination,
+                        and long-term thinking across residential and
+                        commercial interiors.
+                    </p>
+                </div>
+                <div class="space-y-4 col-span-10 md:col-span-4 lg:col-span-4 xl:col-span-2">
+                    <h4 class="text-lg uppercase text-red">
+                        Quick Links
+                    </h4>
+                    <ul class="space-y-4 text-sm font-light">
+                        <li><a href="index.html" class="hover:opacity-60 transition">Home</a></li>
+                        <li><a href="about-us.html" class="hover:opacity-60 transition">About Us</a></li>
+                        <li><a href="projects.html" class="hover:opacity-60 transition">Projects</a></li>
+                        <li><a href="#" class="hover:opacity-60 transition">Blogs</a></li>
+                        <li><a href="contact-us.html" class="hover:opacity-60 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4 col-span-10 md:col-span-4 lg:col-span-4 xl:col-span-3">
+                    <h4 class="text-lg uppercase text-red">
+                        Our Collections
+                    </h4>
+                    <ul class="space-y-4 text-sm font-light">
+                        <li><a href="modular-kitchen.html" class="hover:opacity-60 transition">Modular Kitchen</a></li>
+                        <li><a href="wardrobe.html" class="hover:opacity-60 transition">Wardrobe Collections</a></li>
+                        <li><a href="upvc-doors-windows.html" class="hover:opacity-60 transition">uPVC Doors & Windows</a></li>
+                        <li><a href="premium-laminates.html" class="hover:opacity-60 transition">Premium Laminates</a></li>
+                        <li><a href="3d-wall-panels.html" class="hover:opacity-60 transition">3D Walls</a></li>
+                        <li><a href="#" class="hover:opacity-60 transition">Flooring Solutions</a></li>
+                        <li><a href="#" class="hover:opacity-60 transition">Solid Surfaces</a></li>
+                        <li><a href="architectural-hardware.html" class="hover:opacity-60 transition">Architectural Hardware</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4 col-span-10 md:col-span-4 lg:col-span-4 xl:col-span-3">
+                    <h4 class="text-lg uppercase opacity-90 text-red">
+                        Get in Touch
+                    </h4>
+                    <div class="space-y-4 text-sm font-light opacity-70 max-w-sm">
+                        <div>
+                            <strong class="font-medium mb-1">Address:</strong>
+                            <p class="text-black">1st Floor, Virat MS, Manduwadih, Varanasi, Uttar Pradesh 221103</p>
+                        </div>
+                        <div>
+                            <strong class="font-medium mb-1">Address:</strong>
+                            <p class="text-black">6/966, Amar Shaheed Path, near Maleshemau Police Chawki, Gomti
+                                Nagar, Lucknow, Uttar
+                                Pradesh 226010</p>
+                        </div>
+                        <div>
+                            <strong class="font-medium mb-1">Phone:</strong>
+                            <p class="text-black"><a href="tel:+919839029777" class="hover:opacity-60 transition">+91
+                                    98390 29777</a></p>
+                        </div>
+                        <div>
+                            <strong class="font-medium mb-1">Email:</strong>
+                            <p class="text-black"><a href="mailto:admin@rajesh.agency"
+                                    class="hover:opacity-60 transition">admin@rajesh.agency</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-300/30 py-4">
+            <p class="text-sm text-center font-light">Copyright © 2026 Rajesh Agency. All right reserved. Powered by
+                <a href="https://rantechnology.in/" target="_blank" class="font-bold">RanTechnology</a>
+            </p>
+        </div>
+        </div>
+    </footer>
+
+
+    <!-- script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./js/gsap.min.js"></script>
+    <script src="./js/SplitText.min.js"></script>
+    <script src="./js/ScrollTrigger.min.js"></script>
+
+    <script src="./js/animation.js"></script>
+    <script src="./js/faq.js"></script>
+    <script src="./js/main.js"></script>
+
+
+</body>
+
+</html>
