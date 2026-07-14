@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (overlay.classList.contains("hidden")) {
             toggleModal(true);
         }
-    }, 1000);
+    }, 3000);
     popupTrigger.addEventListener('click', (e) => {
         e.preventDefault();
         const isHidden = overlay.classList.contains("hidden");

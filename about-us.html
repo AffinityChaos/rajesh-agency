@@ -37,7 +37,8 @@
     </div>
     <div class="form-container fixed z-50 inset-0 flex items-center justify-center bg-black/40 hidden">
     
-        <div class="py-12 px-10 rounded-xl bg-white mx-auto w-[98%] lg:w-[32%]">
+        <div class="py-12 px-10 rounded-xl bg-white mx-auto w-[98%] lg:w-[32%]"
+            style="background-image: url('./assets/images/welcome-bg.jpg'); background-size: cover;">
             <div class="flex items-center justify-between">
                 <h3 class="text-center text-3xl">Get Quote</h3>
                 <button type="button" id="closeBtn"
@@ -47,23 +48,23 @@
             <form action="" class="mt-6 space-y-4 w-full" id="contactForm">
                 <div>
                     <input type="text" placeholder="Enter Name"
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                        class="border border-gray-300/60 rounded-sm text-sm w-full py-3 px-3 outline-none" />
                 </div>
                 <div>
                     <input type="tel" placeholder="Enter Phone"
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                        class="border border-gray-300/60 rounded-sm text-sm w-full py-3 px-3 outline-none" />
                 </div>
                 <div>
                     <input type="email" placeholder="Enter Email"
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                        class="border border-gray-300/60 rounded-sm text-sm w-full py-3 px-3 outline-none" />
                 </div>
                 <div>
                     <input type="text" placeholder="Enter Address"
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                        class="border border-gray-300/60 rounded-sm text-sm w-full py-3 px-3 outline-none" />
                 </div>
                 <div>
                     <textarea name="requirement" id=""
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none min-h-24"
+                        class="border border-gray-300/90 rounded-sm text-sm w-full py-3 px-3 outline-none min-h-24"
                         placeholder="requirement"></textarea>
                 </div>
                 <div class="items-center flex justify-center">
@@ -153,10 +154,7 @@
                                         <a href="3d-wall-panels.html" class="block px-6 py-3 hover:bg-gray-100">3D Walls</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
-                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Solid Surface</a>
-                                    </li>
-                                    <li class="border-b border-gray-300/30">
-                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Flooring Solutions</a>
+                                        <a href="flooring-solutions.html" class="block px-6 py-3 hover:bg-gray-100">Flooring Solutions</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
                                         <a href="premium-laminates.html" class="block px-6 py-3 hover:bg-gray-100">Premium Laminates</a>
@@ -216,8 +214,7 @@
                                         Kitchen</a>
                                     <a href="wardrobe.html" class="block text-base py-1 uppercase">Wardrobe Collections</a>
                                     <a href="3d-wall-panels.html" class="block text-base py-1 uppercase">3D Walls</a>
-                                    <a href="#!" class="block text-base py-1 uppercase">Solid Surfaces</a>
-                                    <a href="#!" class="block text-base py-1 uppercase">Flooring Solutions</a>
+                                    <a href="flooring-solutions.html" class="block text-base py-1 uppercase">Flooring Solutions</a>
                                     <a href="premium-laminates.html" class="block text-base py-1 uppercase">Premium Laminates</a>
                                     <a href="architectural-hardware.html" class="block text-base py-1 uppercase">Architectural Hardware</a>
                                     <a href="#!" class="block text-base py-1 uppercase">Kitchen Appliances</a>
@@ -271,7 +268,7 @@
                         class="slide-bg absolute inset-0 w-full h-full object-cover">
                     <div class="absolute inset-0 bg-black/40"></div>
 
-                    <div class="relative z-10 h-full flex items-center justify-center px-10 md:px-24">
+                    <div class="relative z-10 h-full flex items-center justify-center px-10 md:px-24" data-gsap="page-title-content">
                         <div class="max-w-4xl text-center">
                             <div class="tag-box">
                                 <span class="anim-tag inline-flex">About Us</span>
@@ -287,26 +284,26 @@
             </div>
         </section>
 
-        <section
-            class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#f3f1ec]">
+        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#f3f1ec]"
+        data-gsap="about-page">
             <div class="maximum-width mx-auto">
                 <div class="grid grid-cols-1 md:grid-cols-2">
                     <div class="lg:p-12">
                         <div>
                             <span
-                                class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none">OUR STORY</span>
-                            <h2 class="text-4xl font-normal tracking-wide uppercase mb-4 text-green">
+                                class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none anim-tag">OUR STORY</span>
+                            <h2 class="text-4xl font-normal tracking-wide uppercase mb-4 text-green anim-title">
                                 Designing Spaces <br>That Reflect Your Lifestyle
                             </h2>
-                            <p class="text-base leading-relaxed mb-2">Every great space begins with a thoughtful idea. At Rajesh Agency, we believe interior design is more than
+                            <p class="text-base leading-relaxed mb-2 anim-para">Every great space begins with a thoughtful idea. At Rajesh Agency, we believe interior design is more than
                                 selecting materials or arranging furniture—it's about creating environments that enhance the way people live,
                                 work, and connect.</p>
-                            <p class="text-base leading-relaxed mb-2">From modular kitchens and wardrobes to premium interior solutions and architectural products, we bring together
+                            <p class="text-base leading-relaxed mb-2 anim-para">From modular kitchens and wardrobes to premium interior solutions and architectural products, we bring together
                                 creativity, craftsmanship, and quality under one roof. Every project is approached with careful planning,
                                 attention to detail, and a commitment to delivering spaces that are both functional and timeless.</p>
-                            <p class="text-base leading-relaxed mb-2">Today, with studios in Varanasi and Lucknow, we continue to help homeowners, businesses, and developers transform
+                            <p class="text-base leading-relaxed mb-2 anim-para">Today, with studios in Varanasi and Lucknow, we continue to help homeowners, businesses, and developers transform
                                 their ideas into beautifully executed spaces through personalized design and end-to-end execution.</p>
-                            <div data-gsap="blog-cta" class="mt-12 w-full"
+                            <div  class="mt-12 w-full cta"
                                 style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
                                 <a href="/blog"
                                     class="inline-flex items-center justify-center  px-10 py-4 text-sm uppercase tracking-widest bg-red hover:bg-black text-white hover:text-white transition-all duration-300">
@@ -319,7 +316,7 @@
                     <div class="lg:px-12 border-r border-l border-white/30 mt-12">
                         <div class="border-b border-gray-300/30 pb-8">
                             
-                            <div class="flex items-start gap-4 max-w-md">
+                            <div class="flex items-start gap-4 max-w-md" data-gsap="foundation">
                                 <div class="w-18 h-18 drop-shadow rounded-full">
                                     <img src="./assets/logo/our-vision.png" alt="Vision" class="w-full h-full object-contain grayscale-25">
                                 </div>
@@ -333,7 +330,7 @@
                             </div>
                         </div>
                         <div class="mt-8 border-b border-gray-300/30 pb-8">
-                            <div class="flex items-start gap-4 max-w-md">
+                            <div class="flex items-start gap-4 max-w-md" data-gsap="foundation">
                                 <div class="w-18 h-18 drop-shadow rounded-full">
                                     <img src="./assets/logo/our-mission.png" alt="Vision" class="w-full h-full object-contain">
                                 </div>
@@ -344,7 +341,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="mt-8 border-b border-gray-300/30 pb-8">
+                        <div class="mt-8 border-b border-gray-300/30 pb-8" data-gsap="foundation">
                     
                             <div class="flex items-start gap-4 max-w-md">
                                 <div class="w-18 h-18 drop-shadow rounded-full">
@@ -364,12 +361,12 @@
         <section data-gsap="metrics-section" class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16" >
             <div class="maximum-width mx-auto">
                 <div class="max-w-2xl text-center mx-auto">
-                    <span data-gsap="work-sub"
+                    <span data-gsap="metrics-sub"
                         class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none">Since 2006</span>
-                    <h2 data-gsap="work-title" class="text-4xl font-normal tracking-wide uppercase mb-4 text-green">
+                    <h2 data-gsap="metrics-title" class="text-4xl font-normal tracking-wide uppercase mb-4 text-green">
                         Our Journey in Numbers
                     </h2>
-                    <p data-gsap="work-para" class="text-base font-light text-black">
+                    <p data-gsap="metrics-para" class="text-base font-light text-black">
                         A reflection of the trust our clients have placed in us over the years.
                     </p>
                 </div>
@@ -450,8 +447,7 @@
                         <li><a href="upvc-doors-windows.html" class="hover:opacity-60 transition">uPVC Doors & Windows</a></li>
                         <li><a href="premium-laminates.html" class="hover:opacity-60 transition">Premium Laminates</a></li>
                         <li><a href="3d-wall-panels.html" class="hover:opacity-60 transition">3D Walls</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">Flooring Solutions</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">Solid Surfaces</a></li>
+                        <li><a href="flooring-solutions.html" class="hover:opacity-60 transition">Flooring Solutions</a></li>
                         <li><a href="architectural-hardware.html" class="hover:opacity-60 transition">Architectural Hardware</a></li>
                     </ul>
                 </div>

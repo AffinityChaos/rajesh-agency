@@ -111,10 +111,7 @@
                                         <a href="3d-wall-panels.html" class="block px-6 py-3 hover:bg-gray-100">3D Walls</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
-                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Solid Surface</a>
-                                    </li>
-                                    <li class="border-b border-gray-300/30">
-                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Flooring Solutions</a>
+                                        <a href="flooring-solutions.html" class="block px-6 py-3 hover:bg-gray-100">Flooring Solutions</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
                                         <a href="premium-laminates.html" class="block px-6 py-3 hover:bg-gray-100">Premium Laminates</a>
@@ -174,8 +171,7 @@
                                         Kitchen</a>
                                     <a href="wardrobe.html" class="block text-base py-1 uppercase">Wardrobe Collections</a>
                                     <a href="3d-wall-panels.html" class="block text-base py-1 uppercase">3D Walls</a>
-                                    <a href="#!" class="block text-base py-1 uppercase">Solid Surfaces</a>
-                                    <a href="#!" class="block text-base py-1 uppercase">Flooring Solutions</a>
+                                    <a href="flooring-solutions.html" class="block text-base py-1 uppercase">Flooring Solutions</a>
                                     <a href="premium-laminates.html" class="block text-base py-1 uppercase">Premium Laminates</a>
                                     <a href="architectural-hardware.html" class="block text-base py-1 uppercase">Architectural Hardware</a>
                                     <a href="#!" class="block text-base py-1 uppercase">Kitchen Appliances</a>
@@ -229,7 +225,7 @@
                         class="slide-bg absolute inset-0 w-full h-full object-cover">
                     <div class="absolute inset-0 bg-black/40"></div>
 
-                    <div class="relative z-10 h-full flex items-center justify-center px-10 md:px-24">
+                    <div class="relative z-10 h-full flex items-center justify-center px-10 md:px-24" data-gsap="page-title-content">
                         <div class="max-w-4xl text-center">
                             <div class="tag-box">
                                 <span class="anim-tag inline-flex">Get In Touch</span>
@@ -246,16 +242,16 @@
         </section>
 
         <section
-            class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#f3f1ec]">
+            class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16 bg-[#f3f1ec]" data-gsap="contact-section">
             <div class="maximum-width mx-auto">
                 <div class="grid grid-cols-1 md:grid-cols-2">
-                    <div class="p-12 bg-white">
+                    <div class="p-12 bg-white" data-gsap="left-side">
                         <div>
                             <span
-                                class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none">Our
+                                class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none anim-tag1">Our
                                 Studios</span>
                             <h2
-                                class="text-4xl font-normal tracking-wide uppercase mb-4 text-green">
+                                class="text-4xl font-normal tracking-wide uppercase mb-4 text-green anim-title">
                                 Two locations. <br>One standard of work.
                             </h2>
                         </div>
@@ -335,16 +331,16 @@
                             </div>
                         </div>
                     </div>
-                    <div class="p-12 border border-white/30">
+                    <div class="p-12 border border-white/30" data-gsap="right-side">
                         <div>
-                            <span data-gsap="work-sub"
-                                class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none">Book
+                            <span
+                                class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none anim-tag1">Book
                                 a session</span>
-                            <h2 data-gsap="work-title" class="text-4xl font-normal tracking-wide  mb-4 text-green">
+                            <h2 class="text-4xl font-normal tracking-wide  mb-4 text-green anim-title">
                                 Start your <br> consultation
                             </h2>
                         </div>
-                        <div class="mt-12 grid lg:grid-cols-2 gap-6">
+                        <div class="mt-12 grid lg:grid-cols-2 gap-6 anim-form-group">
                             <div>
                                 <label for="name" class="block text-sm font-medium mb-1.5 uppercase tracking-wide">Full
                                     Name</label>
@@ -359,7 +355,7 @@
                                     class="w-full border border-gray-300/50 rounded-md px-3 py-2 focus:outline-none focus:ring-1">
                             </div>
                         </div>
-                        <div class="mt-8">
+                        <div class="mt-8 anim-form-group">
                             <div>
                                 <label for="email"
                                     class="block text-sm font-medium mb-1.5 uppercase tracking-wide">Email
@@ -368,7 +364,7 @@
                                     class="w-full border border-gray-300/50 rounded-md px-3 py-2 focus:outline-none focus:ring-1">
                             </div>
                         </div>
-                        <div class="mt-8 grid lg:grid-cols-2 gap-6">
+                        <div class="mt-8 grid lg:grid-cols-2 gap-6 anim-form-group">
                             <div>
                                 <label for="project-type"
                                     class="block text-sm font-medium mb-1.5 uppercase tracking-wide">Product
@@ -399,7 +395,7 @@
                             </div>
 
                         </div>
-                        <div class="mt-8">
+                        <div class="mt-8 anim-form-group">
                             <div>
                                 <label for="message"
                                     class="block text-sm font-medium mb-1.5 uppercase tracking-wide">Tell us about your
@@ -409,7 +405,7 @@
                                     rows="4"></textarea>
                             </div>
                         </div>
-                        <div class="mt-8">
+                        <div class="mt-8 anim-form-group">
                             <button type="submit"
                                 class="bg-red text-white text-xl py-3 px-6 rounded-md hover:bg-red/80 transition">Request
                                 Consultation</button>
@@ -418,18 +414,18 @@
                 </div>
             </div>
         </section>
-        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16">
+        <section class="w-full py-10 lg:py-12 xl:py-20 3xl:py-24 px-2 md:px-3 lg:px-12 xl:px-16" data-gsap="maps">
             <div class="maximum-width mx-auto">
                 <div>
                     <span
-                        class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none">Our
+                        class="text-[10px] tracking-[0.3em] text-[#b58e58] font-bold uppercase block mb-2 leading-none anim-tag1">Our
                         Sites</span>
-                    <h2 class="text-4xl font-normal tracking-wide uppercase mb-4 text-green">
+                    <h2 class="text-4xl font-normal tracking-wide uppercase mb-4 text-green anim-title">
                         Visit Our Studios
                     </h2>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2">
-                    <div class="p-4 pl-0">
+                    <div class="p-4 pl-0 anim-map">
 
                         <div class="contact-location-info border-b border-gray-300/30 pb-8">
                             <h3
@@ -443,7 +439,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="p-4 border border-white/30">
+                    <div class="p-4 border border-white/30 anim-map">
                         <div class="contact-location-info border-b border-gray-300/30 pb-8">
                             <h3
                                 class="text-red text-xl font-semibold tracking-wider transition-all duration-150 ease-linear">
@@ -498,8 +494,7 @@
                         <li><a href="upvc-doors-windows.html" class="hover:opacity-60 transition">uPVC Doors & Windows</a></li>
                         <li><a href="premium-laminates.html" class="hover:opacity-60 transition">Premium Laminates</a></li>
                         <li><a href="3d-wall-panels.html" class="hover:opacity-60 transition">3D Walls</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">Flooring Solutions</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">Solid Surfaces</a></li>
+                        <li><a href="flooring-solutions.html" class="hover:opacity-60 transition">Flooring Solutions</a></li>
                         <li><a href="architectural-hardware.html" class="hover:opacity-60 transition">Architectural Hardware</a></li>
                     </ul>
                 </div>

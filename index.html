@@ -37,7 +37,8 @@
     </div>
     <div class="form-container fixed z-50 inset-0 flex items-center justify-center bg-black/40 hidden">
     
-        <div class="py-12 px-10 rounded-xl bg-white mx-auto w-[98%] lg:w-[32%]">
+        <div class="py-12 px-10 rounded-xl bg-white mx-auto w-[98%] lg:w-[32%]"
+            style="background-image: url('./assets/images/welcome-bg.jpg'); background-size: cover;">
             <div class="flex items-center justify-between">
                 <h3 class="text-center text-3xl">Get Quote</h3>
                 <button type="button" id="closeBtn"
@@ -47,23 +48,23 @@
             <form action="" class="mt-6 space-y-4 w-full" id="contactForm">
                 <div>
                     <input type="text" placeholder="Enter Name"
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                        class="border border-gray-300/60 rounded-sm text-sm w-full py-3 px-3 outline-none" />
                 </div>
                 <div>
                     <input type="tel" placeholder="Enter Phone"
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                        class="border border-gray-300/60 rounded-sm text-sm w-full py-3 px-3 outline-none" />
                 </div>
                 <div>
                     <input type="email" placeholder="Enter Email"
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                        class="border border-gray-300/60 rounded-sm text-sm w-full py-3 px-3 outline-none" />
                 </div>
                 <div>
                     <input type="text" placeholder="Enter Address"
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none" />
+                        class="border border-gray-300/60 rounded-sm text-sm w-full py-3 px-3 outline-none" />
                 </div>
                 <div>
                     <textarea name="requirement" id=""
-                        class="border border-gray-300/50 rounded-sm text-sm w-full py-3 px-3 outline-none min-h-24"
+                        class="border border-gray-300/90 rounded-sm text-sm w-full py-3 px-3 outline-none min-h-24"
                         placeholder="requirement"></textarea>
                 </div>
                 <div class="items-center flex justify-center">
@@ -153,10 +154,7 @@
                                         <a href="3d-wall-panels.html" class="block px-6 py-3 hover:bg-gray-100">3D Walls</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
-                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Solid Surface</a>
-                                    </li>
-                                    <li class="border-b border-gray-300/30">
-                                        <a href="#" class="block px-6 py-3 hover:bg-gray-100">Flooring Solutions</a>
+                                        <a href="flooring-solutions.html" class="block px-6 py-3 hover:bg-gray-100">Flooring Solutions</a>
                                     </li>
                                     <li class="border-b border-gray-300/30">
                                         <a href="premium-laminates.html" class="block px-6 py-3 hover:bg-gray-100">Premium Laminates</a>
@@ -216,8 +214,7 @@
                                         Kitchen</a>
                                     <a href="wardrobe.html" class="block text-base py-1 uppercase">Wardrobe Collections</a>
                                     <a href="3d-wall-panels.html" class="block text-base py-1 uppercase">3D Walls</a>
-                                    <a href="#!" class="block text-base py-1 uppercase">Solid Surfaces</a>
-                                    <a href="#!" class="block text-base py-1 uppercase">Flooring Solutions</a>
+                                    <a href="flooring-solutions.html" class="block text-base py-1 uppercase">Flooring Solutions</a>
                                     <a href="premium-laminates.html" class="block text-base py-1 uppercase">Premium Laminates</a>
                                     <a href="architectural-hardware.html" class="block text-base py-1 uppercase">Architectural Hardware</a>
                                     <a href="#!" class="block text-base py-1 uppercase">Kitchen Appliances</a>
@@ -411,27 +408,28 @@
                             <!-- Slides -->
                             <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
-                                    <div class="overflow-hidden aspect-5/6 relative">
-                                        <img src="./assets/images/collection-upvc.webp"
-                                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                                            alt="">
-                                        <div class="absolute inset-0 p-4">
-                                            <div
-                                                class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+                                    <a href="upvc-doors-windows.html">
+                                        <div class="overflow-hidden aspect-5/6 relative">
+                                            <img src="./assets/images/collection-upvc.webp"
+                                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
+                                            <div class="absolute inset-0 p-4">
+                                                <div
+                                                    class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
+                                    
+                                                </div>
                                             </div>
                                         </div>
-                                    </div>
-                                    <div
-                                        class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
-                                        <h3
-                                            class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
-                                            uPVC Doors & Windows
-                                        </h3>
-                                        <p class="text-sm mt-1">
-                                            Light, insulation, and structure in harmony
-                                        </p>
-                                    </div>
+                                    </a>
+                                    <a href="upvc-doors-windows.html">
+                                        <div class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
+                                            <h3 class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
+                                                uPVC Doors & Windows
+                                            </h3>
+                                            <p class="text-sm mt-1">
+                                                Light, insulation, and structure in harmony
+                                            </p>
+                                        </div>
+                                    </a>
                                 </div>
                             </div>
                             <div class="swiper-slide" data-gsap="slide">
@@ -464,122 +462,132 @@
                             </div>
                             <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
-                                    <div class="overflow-hidden aspect-5/6 relative">
-                                        <img src="./assets/images/collection-wardrobe.jpeg" alt=""
-                                            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
-                                        <div class="absolute inset-0 p-4">
-                                            <div
-                                                class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+                                    <a href="wardrobe.html">
+                                        <div class="overflow-hidden aspect-5/6 relative">
+                                            <img src="./assets/images/collection-wardrobe.jpeg" alt=""
+                                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
+                                            <div class="absolute inset-0 p-4">
+                                                <div
+                                                    class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
+                                    
+                                                </div>
                                             </div>
                                         </div>
-                                    </div>
-                                    <div
-                                        class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
-                                        <h3
-                                            class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
-                                            Wardrobe Collection
-                                        </h3>
-                                        <p class="text-sm mt-1 ">
-                                            Light, insulation, and structure in harmony
-                                        </p>
-                                    </div>
+                                    </a>
+                                    <a href="wardrobe.html">
+                                        <div class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
+                                            <h3 class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
+                                                Wardrobe Collection
+                                            </h3>
+                                            <p class="text-sm mt-1 ">
+                                                Light, insulation, and structure in harmony
+                                            </p>
+                                        </div>
+                                    </a>
                                 </div>
                             </div>
                             <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
-                                    <div class="overflow-hidden aspect-5/6 relative">
-                                        <img src="./assets/images/collection-3dWalls.webp" alt=""
-                                            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
-                                        <div class="absolute inset-0 p-4">
-                                            <div
-                                                class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+                                    <a href="3d-wall-panels.html">
+                                        <div class="overflow-hidden aspect-5/6 relative">
+                                            <img src="./assets/images/collection-3dWalls.webp" alt=""
+                                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
+                                            <div class="absolute inset-0 p-4">
+                                                <div
+                                                    class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
+                                    
+                                                </div>
                                             </div>
                                         </div>
-                                    </div>
-                                    <div
-                                        class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
-                                        <h3
-                                            class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
-                                            3D Walls
-                                        </h3>
-                                        <p class="text-sm mt-1 ">
-                                            Light, insulation, and structure in harmony
-                                        </p>
-                                    </div>
+                                    </a>
+                                    <a href="3d-wall-panels.html">
+                                        <div class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
+                                            <h3 class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
+                                                3D Walls
+                                            </h3>
+                                            <p class="text-sm mt-1 ">
+                                                Light, insulation, and structure in harmony
+                                            </p>
+                                        </div>
+                                    </a>
                                 </div>
                             </div>
                             <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
-                                    <div class="overflow-hidden aspect-5/6 relative">
-                                        <img src="./assets/images/collection-flooring.jpg" alt=""
-                                            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
-                                        <div class="absolute inset-0 p-4">
-                                            <div
-                                                class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+                                    <a href="flooring-solutions.html">
+                                        <div class="overflow-hidden aspect-5/6 relative">
+                                            <img src="./assets/images/collection-flooring.jpg" alt=""
+                                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
+                                            <div class="absolute inset-0 p-4">
+                                                <div
+                                                    class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
+                                    
+                                                </div>
                                             </div>
                                         </div>
-                                    </div>
-                                    <div
-                                        class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
-                                        <h3
-                                            class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
-                                            Flooring Solutions
-                                        </h3>
-                                        <p class="text-sm mt-1 ">
-                                            Light, insulation, and structure in harmony
-                                        </p>
-                                    </div>
+                                    </a>
+                                    <a href="flooring-solutions.html">
+                                        <div class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
+                                            <h3 class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
+                                                Flooring Solutions
+                                            </h3>
+                                            <p class="text-sm mt-1 ">
+                                                Light, insulation, and structure in harmony
+                                            </p>
+                                        </div>
+                                    </a>
                                 </div>
                             </div>
                             <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
-                                    <div class="overflow-hidden aspect-5/6 relative">
-                                        <img src="./assets/images/collection-3dWalls1.webp" alt=""
-                                            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
-                                        <div class="absolute inset-0 p-4">
-                                            <div
-                                                class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+                                    <a href="premium-laminates.html">
+                                        <div class="overflow-hidden aspect-5/6 relative">
+                                            <img src="./assets/images/collection-3dWalls1.webp" alt=""
+                                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
+                                            <div class="absolute inset-0 p-4">
+                                                <div
+                                                    class="h-full w-full border border-yellow opacity-0 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
+                                    
+                                                </div>
                                             </div>
                                         </div>
-                                    </div>
-                                    <div
-                                        class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
-                                        <h3
-                                            class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
-                                            Premium Laminates
-                                        </h3>
-                                        <p class="text-sm mt-1 ">
-                                            Light, insulation, and structure in harmony
-                                        </p>
-                                    </div>
+                                    </a>
+                                    <a href="premium-laminates.html">
+                                        <div class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
+                                            <h3 class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
+                                                Premium Laminates
+                                            </h3>
+                                            <p class="text-sm mt-1 ">
+                                                Light, insulation, and structure in harmony
+                                            </p>
+                                        </div>
+                                    </a>
                                 </div>
                             </div>
                             <div class="swiper-slide" data-gsap="slide">
                                 <div class="group">
-                                    <div class="overflow-hidden aspect-5/6 relative">
-                                        <img src="./assets/images/collection-hardware.webp" alt=""
-                                            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
-                                        <div class="absolute inset-0 p-4">
-                                            <div
-                                                class="h-full w-full border border-yellow opacity-0  group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
-
+                                    <a href="architectural-hardware.html">
+                                        <div class="overflow-hidden aspect-5/6 relative">
+                                            <img src="./assets/images/collection-hardware.webp" alt=""
+                                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-300 ease-linear">
+                                            <div class="absolute inset-0 p-4">
+                                                <div
+                                                    class="h-full w-full border border-yellow opacity-0  group-hover:opacity-40 group-hover:scale-105 transition-all duration-300 ease-linear">
+                                    
+                                                </div>
                                             </div>
                                         </div>
-                                    </div>
-                                    <div
-                                        class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
-                                        <h3
-                                            class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
-                                            Architectural Hardware
-                                        </h3>
-                                        <p class="text-sm mt-1 ">
-                                            Light, insulation, and structure in harmony
-                                        </p>
-                                    </div>
+                                    </a>
+                                    <a href="architectural-hardware.html">
+                                        <div class="text-center bg-white -translate-y-8 w-[90%] mx-auto p-3 border border-gray-200/10">
+                                            <h3 class="text-lg tracking-wide group-hover:text-red transition-all duration-150 ease-linear">
+                                                Architectural Hardware
+                                            </h3>
+                                            <p class="text-sm mt-1 ">
+                                                Light, insulation, and structure in harmony
+                                            </p>
+                                        </div>
+                                    </a>
                                 </div>
                             </div>
                         </div>
@@ -1520,8 +1528,7 @@
                         <li><a href="upvc-doors-windows.html" class="hover:opacity-60 transition">uPVC Doors & Windows</a></li>
                         <li><a href="premium-laminates.html" class="hover:opacity-60 transition">Premium Laminates</a></li>
                         <li><a href="3d-wall-panels.html" class="hover:opacity-60 transition">3D Walls</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">Flooring Solutions</a></li>
-                        <li><a href="#" class="hover:opacity-60 transition">Solid Surfaces</a></li>
+                        <li><a href="flooring-solutions.html" class="hover:opacity-60 transition">Flooring Solutions</a></li>
                         <li><a href="architectural-hardware.html" class="hover:opacity-60 transition">Architectural Hardware</a></li>
                     </ul>
                 </div>

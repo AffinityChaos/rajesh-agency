@@ -49,7 +49,29 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         grabCursor: true,
     });
+    function pageTitle(){
+        const section = document.querySelector('[data-gsap="page-title-content"]');
+        if (!section) return;
+        const tagEl = section.querySelector('.anim-tag');
+        const titleEl = section.querySelector('.anim-title');
+        const tagSplit = new SplitText(tagEl, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const titleSplit = new SplitText(titleEl, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const tl = gsap.timeline();
+        tl.from(tagSplit.chars, {
+            yPercent: 100,
+            duration: 0.8,
+            stagger: 0.03,
+            ease: "power4.out"
+        })
+            .from(titleSplit.chars, {
+                yPercent: 100,
+                duration: 1,
+                stagger: 0.02,
+                ease: "expo.out"
+            }, "-=0.5");
 
+    }
+    pageTitle()
     function animate(instance) {
         const slide = instance.slides[instance.activeIndex];
         const tagEl = slide.querySelector('.anim-tag');
@@ -104,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         tl.from(splitTitle.chars, {
             opacity: 0,
-            y: 80,
+            x: -20,
             rotateX: -90,
             stagger: 0.04,
             duration: 0.8,
@@ -115,7 +137,176 @@ document.addEventListener('DOMContentLoaded', () => {
                 duration: 0.6
             }, "-=0.4");
     }
+    function initContactSectionAnimation(){
+        const section = document.querySelector('[data-gsap="contact-section"]');
+        if (!section) return;
+        const leftbox = document.querySelector('[data-gsap="left-side"]');
+        const rightbox = document.querySelector('[data-gsap="right-side"]');
+        const contactInfo= leftbox.querySelectorAll('.contact-location-info')
+        const subtag = leftbox.querySelectorAll('.anim-tag1')
+        const title = leftbox.querySelectorAll('.anim-title')
+        const formGroup = rightbox.querySelectorAll('.anim-form-group')
+        const tagRight = rightbox.querySelectorAll('.anim-tag1');
+        const titleRight = rightbox.querySelectorAll('.anim-title');
+        const tagSplit = new SplitText(subtag, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const splitTitle = new SplitText(title, { type: "words, chars" });
+        const tagSplitRight = new SplitText(tagRight, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const splitTitleRight = new SplitText(titleRight, { type: "words, chars" });
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 70%", // Trigger when section is 70% from top
+                toggleActions: "play none none none"
+            }
+        })
+        const tlt = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 70%", // Trigger when section is 70% from top
+                toggleActions: "play none none none"
+            }
+        })
+        tl.from(leftbox, {
+            opacity: 0,
+            y: 100,
+            stagger: 0.02,
+            duration: 0.6,
+            ease: "power2.out"
+        }).from(tagSplit.chars, {
+            yPercent: 100,
+            duration: 0.8,
+            stagger: 0.03,
+            ease: "power4.out"
+        }, "-=0.6").from(splitTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.6,
+                ease: "power2.out"
+            }, "-=0.8").from(contactInfo, {
+            opacity: 0,
+            y: 60,
+            duration: 0.6,
+            stagger: 0.15,
+            ease: "power2.out"
+        }, "-=0.8")
+        tlt.from(rightbox, {
+            opacity: 0,
+            y: 100,
+            stagger: 0.02,
+            duration: 0.8,
+            ease: "power2.out"
+        }).from(tagSplitRight.chars, {
+            yPercent: 100,
+            duration: 0.8,
+            stagger: 0.03,
+            ease: "power4.out"
+        }, "-=0.6").from(splitTitleRight.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.6,
+                ease: "power2.out"
+            }, "-=0.8").from(formGroup, {
+            opacity: 0,
+            y: 60,
+            duration: 0.6,
+            stagger: 0.15,
+            ease: "power2.out"
+        }, "-=0.8")
 
+
+        const sectionMap = document.querySelector('[data-gsap="maps"]');
+        if (!sectionMap) return;
+        const subtagMap = sectionMap.querySelector('.anim-tag1');
+        const titleMap = sectionMap.querySelector('.anim-title');
+        const mapContainer = sectionMap.querySelectorAll('.anim-map');
+        const splitTagMap = new SplitText(subtagMap, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const splitTitleMap = new SplitText(titleMap, { type: "words, chars" });
+        const tltt = gsap.timeline({
+            scrollTrigger: {
+                trigger: sectionMap,
+                start: "top 90%", // Trigger when section is 70% from top
+                toggleActions: "play none none none"
+            }
+        })
+        tltt.from(splitTagMap.chars, {
+            yPercent: 100,
+            duration: 0.8,
+            stagger: 0.03,
+            ease: "power4.out"
+        }).from(splitTitleMap.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.6,
+                ease: "power2.out"
+            }, "-=0.8").from(mapContainer, {
+            opacity: 0,
+            y: 60,
+            duration: 0.6,
+            stagger: 0.15,
+            ease: "power2.out"
+        }, "-=0.8")
+    }
+    
+    function initAboutPageAnimation() {
+        const section = document.querySelector('[data-gsap="about-page"]');
+        if (!section) return;
+        const title = section.querySelector('.anim-title');
+        const subtext = section.querySelector('.anim-tag');
+        const para = section.querySelectorAll('.anim-para');
+        const cta = section.querySelector('.cta');
+        const infoBlocks = section.querySelectorAll('[data-gsap="foundation"]');
+        console.log(cta)
+        const tagSplit = new SplitText(subtext, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const splitTitle = new SplitText(title, { type: "words, chars" });
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 70%", // Trigger when section is 70% from top
+                toggleActions: "play none none none"
+            }
+        });
+        const tlt = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: "top 70%", // Trigger when section is 70% from top
+                toggleActions: "play none none none"
+            }
+        });
+        tl.from(tagSplit.chars, {
+            yPercent: 100,
+            duration: 0.8,
+            stagger: 0.03,
+            ease: "power4.out"
+        }).from(splitTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.6,
+                ease: "power2.out"
+            }, "-=0.8").from(para, {
+                opacity: 0,
+                y: 20,
+                duration: 0.6,
+                stagger: 0.1,
+                ease: "power2.out"
+            }, "-=1") .from(cta, {
+                opacity: 0,
+                y: 20,
+                duration: 0.8,
+                ease: "power2.out"
+            }, "-=0.4");
+            tlt.from(infoBlocks, {
+                opacity: 0,
+                x: 30,
+                duration: 0.6,
+                stagger: 0.15,
+                ease: "power2.out"
+            }, );
+    }
+    
     function initAboutSectionAnimation() {
         const section = document.querySelector('[data-gsap="about-section"]');
         if (!section) return;
@@ -134,6 +325,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 toggleActions: "play none none none"
             }
         });
+        
 
         tl.from(splitTitle.chars, {
             opacity: 0,
@@ -183,7 +375,7 @@ document.addEventListener('DOMContentLoaded', () => {
         })
             .from(splitTitle.chars, {
                 opacity: 0,
-                y: 80,
+                x: -20,
                 stagger: 0.04,
                 duration: 1,
                 ease: "power2.out"
@@ -205,10 +397,12 @@ document.addEventListener('DOMContentLoaded', () => {
     function initMetricsAnimation() {
         const section = document.querySelector('[data-gsap="metrics-section"]');
         if (!section) return;
-
+        const subText = section.querySelector('[data-gsap="metrics-sub"]')
+        const title = section.querySelector('[data-gsap="metrics-title"]')
+        const para = section.querySelector('[data-gsap="metrics-para"]')
         const counters = section.querySelectorAll('[data-gsap="counter"]');
         const labels = section.querySelectorAll('[data-gsap="metric-label"]');
-
+        const splitTitle = new SplitText(title, { type: "words, chars" });
         const tl = gsap.timeline({
             scrollTrigger: {
                 trigger: section,
@@ -218,6 +412,22 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         // 1. Fade in all labels together
+        tl.from(subText, {
+            opacity: 0,
+            y: -20,
+            duration: 0.4
+        }).from(splitTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.04,
+                duration: 1,
+                ease: "power2.out"
+            }, "-=0.2")
+            .from(para, {
+                opacity: 0,
+                y: 80,
+                duration: 0.6
+            }, "-=1")
         tl.from(labels, {
             opacity: 0,
             y: 40,
@@ -237,7 +447,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 onUpdate: function () {
                     counter.innerHTML = Math.ceil(this.targets()[0].innerText);
                 }
-            }, index === 0 ? "-=0.2" : "<");
+            }, index === 0 ? "-=1" : "<");
             // "<" tells GSAP to start this tween at the same time as the previous one
         });
     }
@@ -261,7 +471,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         tl.from(splitTitle.chars, {
             opacity: 0,
-            y: 80,
+            x: -20,
             stagger: 0.04,
             duration: 1,
             ease: "power3.out"
@@ -292,7 +502,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         tl.from(splitTitle.chars, {
             opacity: 0,
-            y: 80,
+            x: -20,
             stagger: 0.04,
             duration: 1,
             ease: "power2.out"
@@ -338,7 +548,7 @@ document.addEventListener('DOMContentLoaded', () => {
         })
             .from(splitTitle.chars, {
                 opacity: 0,
-                y: 80,
+                x: -20,
                 stagger: 0.04,
                 duration: 1,
                 ease: "power2.out"
@@ -388,7 +598,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         tl.from(splitTitle.chars, {
             opacity: 0,
-            y: 40,
+            x: -20,
             stagger: 0.04,
             duration: 0.8,
             ease: "power2.out"
@@ -437,10 +647,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 toggleActions: "play none none none"
             }
         });
+        
 
         tl.from(splitTitle.chars, {
             opacity: 0,
-            y: 80,
+            x: -20,
             stagger: 0.04,
             duration: 1,
             ease: "power2.out"
@@ -478,6 +689,8 @@ document.addEventListener('DOMContentLoaded', () => {
     initCtaSectionAnimation()
 
     initBlogSectionAnimation()
+    initAboutPageAnimation()
+    initContactSectionAnimation()
 });
 
 

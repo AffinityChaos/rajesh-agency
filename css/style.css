@@ -513,9 +513,6 @@
   .h-lh {
     height: 1lh;
   }
-  .min-h-20 {
-    min-height: calc(var(--spacing) * 20);
-  }
   .min-h-24 {
     min-height: calc(var(--spacing) * 24);
   }
@@ -545,15 +542,6 @@
   }
   .w-64 {
     width: calc(var(--spacing) * 64);
-  }
-  .w-\[32\%\] {
-    width: 32%;
-  }
-  .w-\[40\%\] {
-    width: 40%;
-  }
-  .w-\[60\%\] {
-    width: 60%;
   }
   .w-\[90\%\] {
     width: 90%;
@@ -752,10 +740,6 @@
   .rounded-xl {
     border-radius: var(--radius-xl);
   }
-  .rounded-l-lg {
-    border-top-left-radius: var(--radius-lg);
-    border-bottom-left-radius: var(--radius-lg);
-  }
   .rounded-r-lg {
     border-top-right-radius: var(--radius-lg);
     border-bottom-right-radius: var(--radius-lg);
@@ -789,9 +773,6 @@
       border-color: color-mix(in oklab, var(--color-gray-200) 10%, transparent);
     }
   }
-  .border-gray-300 {
-    border-color: var(--color-gray-300);
-  }
   .border-gray-300\/20 {
     border-color: color-mix(in srgb, oklch(87.2% 0.01 258.338) 20%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
@@ -814,6 +795,18 @@
     border-color: color-mix(in srgb, oklch(87.2% 0.01 258.338) 50%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       border-color: color-mix(in oklab, var(--color-gray-300) 50%, transparent);
+    }
+  }
+  .border-gray-300\/60 {
+    border-color: color-mix(in srgb, oklch(87.2% 0.01 258.338) 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-gray-300) 60%, transparent);
+    }
+  }
+  .border-gray-300\/90 {
+    border-color: color-mix(in srgb, oklch(87.2% 0.01 258.338) 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-gray-300) 90%, transparent);
     }
   }
   .border-gray-400\/20 {
@@ -1453,14 +1446,6 @@
       }
     }
   }
-  .hover\:border-0 {
-    &:hover {
-      @media (hover: hover) {
-        border-style: var(--tw-border-style);
-        border-width: 0px;
-      }
-    }
-  }
   .hover\:bg-\[hsl\(126\,55\%\,40\%\)\] {
     &:hover {
       @media (hover: hover) {
@@ -1973,16 +1958,6 @@
   .\32 xl\:py-24 {
     @media (width >= 90rem) {
       padding-block: calc(var(--spacing) * 24);
-    }
-  }
-  .\33 xl\:h-14 {
-    @media (width >= 96rem) {
-      height: calc(var(--spacing) * 14);
-    }
-  }
-  .\33 xl\:w-14 {
-    @media (width >= 96rem) {
-      width: calc(var(--spacing) * 14);
     }
   }
   .\33 xl\:py-24 {
