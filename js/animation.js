@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }, "-=0.5");
 
     }
-    pageTitle()
+    
     function animate(instance) {
         const slide = instance.slides[instance.activeIndex];
         const tagEl = slide.querySelector('.anim-tag');
@@ -249,7 +249,320 @@ document.addEventListener('DOMContentLoaded', () => {
             ease: "power2.out"
         }, "-=0.8")
     }
+    function initProductPageanimation(){
+        const productSection = document.querySelector('[data-gsap="product-main"]');
+        if (!productSection) return;
+        const productMainTag = productSection.querySelector('.anim-tag1');
+        const productMainTitle = productSection.querySelector('.anim-title');
+        const productMainPara = productSection.querySelector('.anim-para');
+        const productMainImg = productSection.querySelector('.anim-img');
+        const productMainCta = productSection.querySelector('.product-cta');
+        const splitProductMainTag = new SplitText(productMainTag, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const splitProductMainTitle = new SplitText(productMainTitle, { type: "words, chars" });
+        const tl = gsap.timeline({
+            scrollTrigger:{
+                trigger:productSection,
+                start:"top 70%",
+                toggleActions: "play none none none"
+            }
+        });
+        const ttl = gsap.timeline({
+            scrollTrigger:{
+                trigger:productSection,
+                start:"top 70%",
+                toggleActions: "play none none none"
+            }
+        });
+        tl.from(splitProductMainTag.chars, {
+            yPercent: 100,
+            duration: 0.4,
+            stagger: 0.03,
+            ease: "power4.out"
+        }).from(splitProductMainTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.4,
+                ease: "power2.out"
+            }, "-=0.8").from(productMainPara, {
+                opacity:0,
+                y:40,
+                duration:0.4,
+                ease:'power2.out'
+            }, "-=0.8").from(productMainCta, {
+                opacity:0,
+                y:40,
+                duration:0.4,
+                ease:"power2.out"
+            }, "-=0.6");
+        ttl.from(productMainImg, {
+                scaleX: 0,             // Start with 0 width (scaled)
+                transformOrigin: "left center", // Anchor the growth to the left side
+                opacity: 0,
+                duration: 0.8, 
+                delay:0.2,        // Slightly longer looks better for expansion
+                ease: "expo.out",
+                clearProps: "transform" // Important: removes the scale after so hover effects still work
+            });
+    }
+    function initProductOptionAnimation(){
+        const productOptionSection = document.querySelector('[data-gsap="product-options"]');
+        if (!productOptionSection) return;
+        const productOptionTag = productOptionSection.querySelector('.anim-tag1');
+        const productOptionTitle = productOptionSection.querySelector('.anim-title');
+        const productOptionpara = productOptionSection.querySelector('.anim-para');
+        const productOptioncard = productOptionSection.querySelectorAll('.anim-card');
+        const splitProductOptionTag = new SplitText(productOptionTag, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const splitProductOptionTitle = new SplitText(productOptionTitle, { type: "words, chars" });
+        const tl = gsap.timeline({
+            scrollTrigger:{
+                trigger:productOptionSection,
+                start:"top 70%",
+                toggleActions: "play none none none"
+            }
+        });
+        tl.from(splitProductOptionTag.chars, {
+            yPercent: 100,
+            duration: 0.4,
+            stagger: 0.03,
+            ease: "power4.out"
+        }).from(splitProductOptionTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.4,
+                ease: "power2.out"
+            }, "-=0.6").from(productOptionpara, {
+                opacity:0,
+                x:-20,
+                duration:0.4,
+                ease:'power2.out'
+            }, "-=0.8").from(productOptioncard, {
+                opacity:0,
+                y:40,
+                stagger: 0.1,
+                duration:0.8,
+                ease:'power2.out'
+            }, "-=0.4")
+    }
+    function initLocksSectionAnimation() {
+        const section = document.querySelector('[data-gsap="product-detail-section"]');
+        if (!section) return;
+        const header = section.querySelector('[data-gsap="product-detail-header"]');
+        if (header) {
+            const subTag = header.querySelector('.anim-tag1');
+            const title = header.querySelector('.anim-title');
+            const para = header.querySelector('.anim-para')
+            const splitTag = new SplitText(subTag, { type: "chars, lines", linesClass: "overflow-hidden" });
+            const splitTitle = new SplitText(title, { type: "words, chars" });
+            gsap.timeline({
+                scrollTrigger: {
+                    trigger: section,
+                    start: "top 70%",
+                    toggleActions: "play none none none"
+                }
+            }).from(splitTag.chars, {
+                yPercent: 100,
+                duration: 0.4,
+                stagger: 0.03,
+                ease: "power4.out"
+            }).from(splitTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.4,
+                ease: "power2.out"
+            }, "-=0.6").from(para, {
+                opacity: 0,
+                x: -20,
+                duration: 0.4,
+                ease: 'power2.out'
+            }, "-=0.8")
+        }
+        
+
+        const rows = section.querySelectorAll('[data-gsap="product-detail-row"]');
+ 
+        rows.forEach((row) => {
+            const imgs = row.querySelectorAll('.anim-img');
+            const title = row.querySelector('.anim-title');
+            const para = row.querySelector('.anim-para');
+            const splitTitle = new SplitText(title, { type: "words, chars" });
+            gsap.timeline({
+                scrollTrigger: {
+                    trigger: row,
+                    start: "top 80%",
+                    toggleActions: "play none none none"
+                }
+            })
+                .from(imgs, {
+                    opacity: 0,
+                    scaleX: 0,             // Start with 0 width (scaled)
+                    transformOrigin: "right center",
+                    duration: 0.9,
+                    ease: "power2.out"
+                })
+                .from(splitTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.4,
+                ease: "power2.out"
+            }, "-=0.8").from(para, {
+                opacity:0,
+                y:40,
+                duration:0.4,
+                ease:'power2.out'
+            })
+        });
+    }
+    function initLocksSectionAnimation1() {
+        const section = document.querySelector('[data-gsap="product-detail-section1"]');
+        if (!section) return;
+        const header = section.querySelector('[data-gsap="product-detail-header"]');
+        if (header) {
+            const subTag = header.querySelector('.anim-tag1');
+            const title = header.querySelector('.anim-title');
+            const para = header.querySelector('.anim-para')
+            const splitTag = new SplitText(subTag, { type: "chars, lines", linesClass: "overflow-hidden" });
+            const splitTitle = new SplitText(title, { type: "words, chars" });
+            gsap.timeline({
+                scrollTrigger: {
+                    trigger: section,
+                    start: "top 70%",
+                    toggleActions: "play none none none"
+                }
+            }).from(splitTag.chars, {
+                yPercent: 100,
+                duration: 0.4,
+                stagger: 0.03,
+                ease: "power4.out"
+            }).from(splitTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.4,
+                ease: "power2.out"
+            }, "-=0.6").from(para, {
+                opacity: 0,
+                x: -20,
+                duration: 0.4,
+                ease: 'power2.out'
+            }, "-=0.8")
+        }
+        
+
+        const rows = section.querySelectorAll('[data-gsap="product-detail-row"]');
+ 
+        rows.forEach((row) => {
+            const imgs = row.querySelectorAll('.anim-img');
+            const title = row.querySelector('.anim-title');
+            const para = row.querySelector('.anim-para');
+            const splitTitle = new SplitText(title, { type: "words, chars" });
+            gsap.timeline({
+                scrollTrigger: {
+                    trigger: row,
+                    start: "top 80%",
+                    toggleActions: "play none none none"
+                }
+            })
+                .from(imgs, {
+                    opacity: 0,
+                    scaleX: 0,             // Start with 0 width (scaled)
+                    transformOrigin: "right center",
+                    duration: 0.9,
+                    ease: "power2.out"
+                })
+                .from(splitTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.4,
+                ease: "power2.out"
+            }, "-=0.8").from(para, {
+                opacity:0,
+                y:40,
+                duration:0.4,
+                ease:'power2.out'
+            })
+        });
+    }
     
+    function initProductPartnerAnimation(){
+        const productOptionSection = document.querySelector('[data-gsap="product-partners"]');
+        if (!productOptionSection) return;
+        const productOptionTag = productOptionSection.querySelector('.anim-tag1');
+        const productOptionTitle = productOptionSection.querySelector('.anim-title');
+        const productOptionpara = productOptionSection.querySelector('.anim-para');
+        const productOptioncard = productOptionSection.querySelectorAll('.anim-card');
+        const splitProductOptionTag = new SplitText(productOptionTag, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const splitProductOptionTitle = new SplitText(productOptionTitle, { type: "words, chars" });
+        const tl = gsap.timeline({
+            scrollTrigger:{
+                trigger:productOptionSection,
+                start:"top 80%",
+                toggleActions: "play none none none"
+            }
+        });
+        tl.from(splitProductOptionTag.chars, {
+            yPercent: 100,
+            duration: 0.4,
+            stagger: 0.03,
+            ease: "power4.out"
+        }).from(splitProductOptionTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.4,
+                ease: "power2.out"
+            }, "-=0.6").from(productOptionpara, {
+                opacity:0,
+                x:-20,
+                duration:0.4,
+                ease:'power2.out'
+            }, "-=0.6").from(productOptioncard, {
+                opacity:0,
+                y:40,
+                stagger: 0.08,
+                duration:0.8,
+                ease:'power2.out'
+            },"-=0.8")
+    }
+    function initFaqsAnimation(){
+        const section = document.querySelector('[data-gsap="faq"]');
+        if (!section) return;
+        const subTag = section.querySelector('.anim-tag1');
+        const title = section.querySelector('.anim-title');
+        const faq = section.querySelectorAll('.anim-faq');
+        const splitTag = new SplitText(subTag, { type: "chars, lines", linesClass: "overflow-hidden" });
+        const splitTitle = new SplitText(title, { type: "words, chars" });
+        const tl = gsap.timeline({
+            scrollTrigger:{
+                trigger:section,
+                start:"top 70%",
+                toggleActions: "play none none none"
+            }
+        });
+        tl.from(splitTag.chars, {
+            yPercent: 100,
+            duration: 0.4,
+            stagger: 0.02,
+            ease: "power4.out"
+        }).from(splitTitle.chars, {
+                opacity: 0,
+                x: -20,
+                stagger: 0.02,
+                duration: 0.4,
+                ease: "power2.out"
+            }, "-=0.6").from(faq, {
+                opacity:0,
+                y:40,
+                stagger:0.08,
+                duration:1,
+                ease:'power2.out'
+            })
+
+    }
     function initAboutPageAnimation() {
         const section = document.querySelector('[data-gsap="about-page"]');
         if (!section) return;
@@ -258,7 +571,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const para = section.querySelectorAll('.anim-para');
         const cta = section.querySelector('.cta');
         const infoBlocks = section.querySelectorAll('[data-gsap="foundation"]');
-        console.log(cta)
         const tagSplit = new SplitText(subtext, { type: "chars, lines", linesClass: "overflow-hidden" });
         const splitTitle = new SplitText(title, { type: "words, chars" });
         const tl = gsap.timeline({
@@ -689,8 +1001,15 @@ document.addEventListener('DOMContentLoaded', () => {
     initCtaSectionAnimation()
 
     initBlogSectionAnimation()
+    pageTitle()
     initAboutPageAnimation()
     initContactSectionAnimation()
+    initProductPageanimation()
+    initProductOptionAnimation()
+    initProductPartnerAnimation()
+    initLocksSectionAnimation()
+    initLocksSectionAnimation1()
+    initFaqsAnimation()
 });
 
 
